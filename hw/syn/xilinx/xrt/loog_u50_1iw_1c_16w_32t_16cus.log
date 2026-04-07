@@ -1,0 +1,855 @@
+nohup: ignoring input
+mkdir -p loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/bin; cd loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw; emconfigutil --platform xilinx_u50_gen3x16_xdma_201920_3 --od ../loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/bin
+
+****** configutil v2021.1 (64-bit)
+  **** SW Build 3246112 on 2021-06-09-14:19:56
+    ** Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+
+INFO: [ConfigUtil 60-895]   Target platform: /opt/xilinx/platforms/xilinx_u50_gen3x16_xdma_201920_3/xilinx_u50_gen3x16_xdma_201920_3.xpfm
+INFO: [ConfigUtil 60-1578]   This platform contains Xilinx Shell Archive '/opt/xilinx/platforms/xilinx_u50_gen3x16_xdma_201920_3/hw/hw.xsa'
+INFO: [ConfigUtil 60-1032]  
+emulation configuration file `emconfig.json` is created in ../loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/bin directory 
+mkdir -p loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw; cd loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw; /vortex/hw/scripts/gen_sources.sh -P -DNDEBUG -DSYNTHESIS -DVIVADO -DXLEN_32 -DNUM_CLUSTERS=1 -DNUM_CORES=1 -I/vortex/hw/rtl -I/vortex/hw/rtl/libs -I/vortex/hw/rtl/interfaces -I/vortex/hw/rtl/core -I/vortex/hw/rtl/mem -I/vortex/hw/rtl/cache -I/vortex/hw/rtl/afu/xrt -I/vortex/hw/rtl/fpu -Csrc -Osources.txt
+mkdir -p loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw; cd loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw;	"/opt/Xilinx/Vivado/2021.1"/bin/vivado -mode batch -source /vortex/hw/syn/xilinx/xrt/scripts/gen_xo.tcl -tclargs ../loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/bin/vortex_afu.xo vortex_afu sources.txt /vortex/hw/scripts ../loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw
+
+****** Vivado v2021.1_AR76780 (64-bit)
+  **** SW Build 3247384 on Thu Jun 10 19:36:07 MDT 2021
+  **** IP Build 3246043 on Fri Jun 11 00:30:35 MDT 2021
+    ** Copyright 1986-2021 Xilinx, Inc. All Rights Reserved.
+
+source /vortex/hw/syn/xilinx/xrt/scripts/gen_xo.tcl
+# if { $::argc != 5 } {
+#     puts "ERROR: Program \"$::argv0\" requires 4 arguments!\n"
+#     puts "Usage: $::argv0 <xoname> <krnl_name> <vcs_file> <tool_dir> <build_dir>\n"
+#     exit
+# }
+# set xoname    [lindex $::argv 0]
+# set krnl_name [lindex $::argv 1]
+# set vcs_file  [lindex $::argv 2]
+# set tool_dir  [lindex $::argv 3]
+# set build_dir [lindex $::argv 4]
+# set script_path [ file dirname [ file normalize [ info script ] ] ]
+# if {[file exists "${xoname}"]} {
+#     file delete -force "${xoname}"
+# }
+# set argv [list ${build_dir}/ip]
+# set argc 1
+# source ${script_path}/gen_ip.tcl
+## if { $::argc != 1 } {
+##     puts "ERROR: Program \"$::argv0\" requires 1 arguments!\n"
+##     puts "Usage: $::argv0 <ip_dir>\n"
+##     exit
+## }
+## set ip_dir [lindex $::argv 0]
+## file mkdir ${ip_dir}
+## create_project -in_memory
+## create_ip -name floating_point -vendor xilinx.com -library ip -version 7.1 -module_name xil_fdiv -dir ${ip_dir}
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/opt/Xilinx/Vivado/2021.1/patches/AR76780_Vivado_2021_1_preliminary_rev1/vivado/data/ip'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/opt/Xilinx/Vivado/2021.1/data/ip'.
+## set_property -dict [list CONFIG.Component_Name {xil_fdiv} CONFIG.Operation_Type {Divide} CONFIG.Flow_Control {NonBlocking} CONFIG.Has_ACLKEN {true} CONFIG.C_Has_UNDERFLOW {true} CONFIG.C_Has_OVERFLOW {true} CONFIG.C_Has_INVALID_OP {true} CONFIG.C_Has_DIVIDE_BY_ZERO {true} CONFIG.A_Precision_Type {Single} CONFIG.C_A_Exponent_Width {8} CONFIG.C_A_Fraction_Width {24} CONFIG.Result_Precision_Type {Single} CONFIG.C_Result_Exponent_Width {8} CONFIG.C_Result_Fraction_Width {24} CONFIG.C_Mult_Usage {No_Usage} CONFIG.Has_RESULT_TREADY {false} CONFIG.C_Latency {28} CONFIG.C_Rate {1}] [get_ips xil_fdiv]
+WARNING: [Vivado 12-3523] Attempt to change 'Component_Name' from 'xil_fdiv' to 'xil_fdiv' is not allowed and is ignored.
+## create_ip -name floating_point -vendor xilinx.com -library ip -version 7.1 -module_name xil_fsqrt -dir ${ip_dir}
+## set_property -dict [list CONFIG.Component_Name {xil_fsqrt} CONFIG.Operation_Type {Square_root} CONFIG.Flow_Control {NonBlocking} CONFIG.Has_ACLKEN {true} CONFIG.C_Has_INVALID_OP {true} CONFIG.A_Precision_Type {Single} CONFIG.C_A_Exponent_Width {8} CONFIG.C_A_Fraction_Width {24} CONFIG.Result_Precision_Type {Single} CONFIG.C_Result_Exponent_Width {8} CONFIG.C_Result_Fraction_Width {24} CONFIG.C_Mult_Usage {No_Usage} CONFIG.Has_RESULT_TREADY {false} CONFIG.C_Latency {28} CONFIG.C_Rate {1}] [get_ips xil_fsqrt]
+WARNING: [Vivado 12-3523] Attempt to change 'Component_Name' from 'xil_fsqrt' to 'xil_fsqrt' is not allowed and is ignored.
+## create_ip -name floating_point -vendor xilinx.com -library ip -version 7.1 -module_name xil_fma -dir ${ip_dir}
+## set_property -dict [list CONFIG.Component_Name {xil_fma} CONFIG.Operation_Type {FMA} CONFIG.Add_Sub_Value {Add} CONFIG.Flow_Control {NonBlocking} CONFIG.Has_ACLKEN {true} CONFIG.C_Has_UNDERFLOW {true} CONFIG.C_Has_OVERFLOW {true} CONFIG.C_Has_INVALID_OP {true} CONFIG.Has_A_TUSER {false} CONFIG.A_Precision_Type {Single} CONFIG.C_A_Exponent_Width {8} CONFIG.C_A_Fraction_Width {24} CONFIG.Result_Precision_Type {Single} CONFIG.C_Result_Exponent_Width {8} CONFIG.C_Result_Fraction_Width {24} CONFIG.C_Mult_Usage {Medium_Usage} CONFIG.Has_RESULT_TREADY {false} CONFIG.C_Latency {16} CONFIG.C_Rate {1} CONFIG.A_TUSER_Width {1}] [get_ips xil_fma]
+WARNING: [Vivado 12-3523] Attempt to change 'Component_Name' from 'xil_fma' to 'xil_fma' is not allowed and is ignored.
+## generate_target all [get_ips]
+INFO: [IP_Flow 19-1686] Generating 'Instantiation Template' target for IP 'xil_fdiv'...
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'xil_fdiv'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'xil_fdiv'...
+INFO: [IP_Flow 19-1686] Generating 'C Simulation' target for IP 'xil_fdiv'...
+INFO: [IP_Flow 19-1686] Generating 'Test Bench' target for IP 'xil_fdiv'...
+INFO: [IP_Flow 19-1686] Generating 'Change Log' target for IP 'xil_fdiv'...
+INFO: [IP_Flow 19-1686] Generating 'Instantiation Template' target for IP 'xil_fma'...
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'xil_fma'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'xil_fma'...
+INFO: [IP_Flow 19-1686] Generating 'C Simulation' target for IP 'xil_fma'...
+INFO: [IP_Flow 19-1686] Generating 'Test Bench' target for IP 'xil_fma'...
+INFO: [IP_Flow 19-1686] Generating 'Change Log' target for IP 'xil_fma'...
+INFO: [IP_Flow 19-1686] Generating 'Instantiation Template' target for IP 'xil_fsqrt'...
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'xil_fsqrt'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'xil_fsqrt'...
+INFO: [IP_Flow 19-1686] Generating 'C Simulation' target for IP 'xil_fsqrt'...
+INFO: [IP_Flow 19-1686] Generating 'Test Bench' target for IP 'xil_fsqrt'...
+INFO: [IP_Flow 19-1686] Generating 'Change Log' target for IP 'xil_fsqrt'...
+## close_project -delete
+# set argv [list ${krnl_name} ${vcs_file} ${tool_dir} ${build_dir}]
+# set argc 4
+# source ${script_path}/package_kernel.tcl
+## if { $::argc != 4 } {
+##     puts "ERROR: Program \"$::argv0\" requires 4 arguments!\n"
+##     puts "Usage: $::argv0 <krnl_name> <vcs_file> <tool_dir> <build_dir>\n"
+##     exit
+## }
+## set krnl_name [lindex $::argv 0]
+## set vcs_file  [lindex $::argv 1]
+## set tool_dir  [lindex $::argv 2]
+## set build_dir [lindex $::argv 3]
+## set path_to_packaged "${build_dir}/xo/packaged_kernel"
+## set path_to_tmp_project "${build_dir}/xo/project"
+## source "${tool_dir}/parse_vcs_list.tcl"
+### proc parse_vcs_list {flist_path} {
+###     set f [split [string trim [read [open $flist_path r]]] "\n"]
+###     set flist [list ]
+###     set dir_list [list ]
+###     set def_list [list ]
+###     foreach x $f {
+###         if {![string match "" $x]} {
+###             # If the item starts with +incdir+, directory files need to be added
+###             if {[string match "#*" $x]} {
+###                 # get rid of comment line
+###             } elseif {[string match "+incdir+*" $x]} {
+###                 set trimchars "+incdir+"
+###                 set temp [string trimleft $x $trimchars]
+###                 set expanded [subst $temp]
+###                 lappend dir_list $expanded
+###             } elseif {[string match "+define+*" $x]} {
+###                 set trimchars "+define+"
+###                 set temp [string trimleft $x $trimchars]
+###                 set expanded [subst $temp]
+###                 lappend def_list $expanded
+###             } else {
+###                 set expanded [subst $x]
+###                 lappend flist $expanded
+###             }
+###         }
+###     }
+### 
+###     #puts $flist
+###     #puts $dir_list
+###     #puts $def_list
+### 
+###     return [list $flist $dir_list $def_list]
+### }
+## set vlist [parse_vcs_list "${vcs_file}"]
+## set vsources_list  [lindex $vlist 0]
+## set vincludes_list [lindex $vlist 1]
+## set vdefines_list  [lindex $vlist 2]
+## set chipscope 0
+## foreach def $vdefines_list {
+##     set fields [split $def "="]
+##     set name [lindex $fields 0]
+##     if { $name == "CHIPSCOPE" } {
+##         set chipscope 1
+##     }
+## }
+## create_project -force kernel_pack $path_to_tmp_project
+## add_files -norecurse ${vsources_list}
+## set obj [get_filesets sources_1]
+## set files [list \
+##  [file normalize "${build_dir}/ip/xil_fdiv/xil_fdiv.xci"] \
+##  [file normalize "${build_dir}/ip/xil_fma/xil_fma.xci"] \
+##  [file normalize "${build_dir}/ip/xil_fsqrt/xil_fsqrt.xci"] \
+## ]
+## add_files -verbose -norecurse -fileset $obj $files
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/opt/Xilinx/Vivado/2021.1/patches/AR76780_Vivado_2021_1_preliminary_rev1/vivado/data/ip'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/opt/Xilinx/Vivado/2021.1/data/ip'.
+## set_property include_dirs ${vincludes_list} [current_fileset]
+## set obj [get_filesets sources_1]
+## set_property -verbose -name "top" -value ${krnl_name} -objects $obj
+## if { $chipscope == 1 } {
+##     # hw debugging
+##     create_ip -name axis_ila -vendor xilinx.com -library ip -version 1.1 -module_name ila_afu
+##     set_property -dict [list CONFIG.C_ADV_TRIGGER {true} \
+##                              CONFIG.C_EN_STRG_QUAL {1} \
+##                              CONFIG.C_DATA_DEPTH {4096} \
+##                              CONFIG.C_NUM_OF_PROBES {2} \
+##                              CONFIG.C_PROBE0_WIDTH {8} \
+##                              CONFIG.C_PROBE1_WIDTH {24} \
+##                         ] [get_ips ila_afu]
+##     generate_target {instantiation_template} [get_files ila_afu.xci]
+##     set_property generate_synth_checkpoint false [get_files ila_afu.xci]
+## 
+##     create_ip -name axis_ila -vendor xilinx.com -library ip -version 1.1 -module_name ila_fetch
+##     set_property -dict [list CONFIG.C_ADV_TRIGGER {true} \
+##                              CONFIG.C_EN_STRG_QUAL {1} \
+##                              CONFIG.C_DATA_DEPTH {4096} \
+##                              CONFIG.C_NUM_OF_PROBES {3} \
+##                              CONFIG.C_PROBE0_WIDTH {128} \
+##                              CONFIG.C_PROBE1_WIDTH {128} \
+##                              CONFIG.C_PROBE2_WIDTH {128} \
+##                         ] [get_ips ila_fetch]
+##     generate_target {instantiation_template} [get_files ila_fetch.xci]
+##     set_property generate_synth_checkpoint false [get_files ila_fetch.xci]
+## 
+##     create_ip -name axis_ila -vendor xilinx.com -library ip -version 1.1 -module_name ila_issue
+##     set_property -dict [list CONFIG.C_ADV_TRIGGER {true} \
+##                              CONFIG.C_EN_STRG_QUAL {1} \
+##                              CONFIG.C_DATA_DEPTH {4096} \
+##                              CONFIG.C_NUM_OF_PROBES {2} \
+##                              CONFIG.C_PROBE0_WIDTH {256} \
+##                              CONFIG.C_PROBE1_WIDTH {128} \
+##                         ] [get_ips ila_issue]
+##     generate_target {instantiation_template} [get_files ila_issue.xci]
+##     set_property generate_synth_checkpoint false [get_files ila_issue.xci]
+## 
+##     create_ip -name axis_ila -vendor xilinx.com -library ip -version 1.1 -module_name ila_lsu
+##     set_property -dict [list CONFIG.C_ADV_TRIGGER {true} \
+##                              CONFIG.C_EN_STRG_QUAL {1} \
+##                              CONFIG.C_DATA_DEPTH {4096} \
+##                              CONFIG.C_NUM_OF_PROBES {4} \
+##                              CONFIG.C_PROBE0_WIDTH {256} \
+##                              CONFIG.C_PROBE1_WIDTH {128} \
+##                              CONFIG.C_PROBE2_WIDTH {288} \
+##                              CONFIG.C_PROBE3_WIDTH {256} \
+##                         ] [get_ips ila_lsu]
+##     generate_target {instantiation_template} [get_files ila_lsu.xci]
+##     set_property generate_synth_checkpoint false [get_files ila_lsu.xci]
+## 
+##     create_ip -name axis_ila -vendor xilinx.com -library ip -version 1.1 -module_name ila_msched
+##     set_property -dict [list CONFIG.C_ADV_TRIGGER {true} \
+##                              CONFIG.C_EN_STRG_QUAL {1} \
+##                              CONFIG.C_DATA_DEPTH {4096} \
+##                              CONFIG.C_NUM_OF_PROBES {4} \
+##                              CONFIG.C_PROBE0_WIDTH {128} \
+##                              CONFIG.C_PROBE1_WIDTH {128} \
+##                              CONFIG.C_PROBE2_WIDTH {128} \
+##                              CONFIG.C_PROBE3_WIDTH {128} \
+##                         ] [get_ips ila_msched]
+##     generate_target {instantiation_template} [get_files ila_msched.xci]
+##     set_property generate_synth_checkpoint false [get_files ila_msched.xci]
+## }
+## update_compile_order -fileset sources_1
+## update_compile_order -fileset sim_1
+## ipx::package_project -root_dir $path_to_packaged -vendor xilinx.com -library RTLKernel -taxonomy /KernelIP -import_files -set_current false
+WARNING: [IP_Flow 19-4656] Synthesis file group is packaged with a Dependency property value '/vortex/hw/syn/xilinx/xrt/loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/src' although it may not be recognized as a synthesis -include_dir property after IP delivery.
+WARNING: [IP_Flow 19-3833] Unreferenced file from the top module is not packaged: '/vortex/hw/syn/xilinx/xrt/loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/src/VX_core_top.sv'.
+WARNING: [IP_Flow 19-3833] Unreferenced file from the top module is not packaged: '/vortex/hw/syn/xilinx/xrt/loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/src/VX_gpr_slice.sv'.
+WARNING: [IP_Flow 19-3833] Unreferenced file from the top module is not packaged: '/vortex/hw/syn/xilinx/xrt/loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/src/VX_fpu_fpnew.sv'.
+WARNING: [IP_Flow 19-3833] Unreferenced file from the top module is not packaged: '/vortex/hw/syn/xilinx/xrt/loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/src/VX_scope_switch.sv'.
+WARNING: [IP_Flow 19-3833] Unreferenced file from the top module is not packaged: '/vortex/hw/syn/xilinx/xrt/loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/src/VX_fpu_dpi.sv'.
+WARNING: [IP_Flow 19-3833] Unreferenced file from the top module is not packaged: '/vortex/hw/syn/xilinx/xrt/loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/src/VX_cache_top.sv'.
+WARNING: [IP_Flow 19-3833] Unreferenced file from the top module is not packaged: '/vortex/hw/syn/xilinx/xrt/loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/src/VX_serial_mul.sv'.
+WARNING: [IP_Flow 19-3833] Unreferenced file from the top module is not packaged: '/vortex/hw/syn/xilinx/xrt/loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/src/VX_index_queue.sv'.
+WARNING: [IP_Flow 19-3833] Unreferenced file from the top module is not packaged: '/vortex/hw/syn/xilinx/xrt/loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/src/VX_mem_adapter.sv'.
+WARNING: [IP_Flow 19-3833] Unreferenced file from the top module is not packaged: '/vortex/hw/syn/xilinx/xrt/loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/src/VX_pipeline_perf_if.sv'.
+WARNING: [IP_Flow 19-3833] Unreferenced file from the top module is not packaged: '/vortex/hw/syn/xilinx/xrt/loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/src/VX_onehot_mux.sv'.
+WARNING: [IP_Flow 19-3833] Unreferenced file from the top module is not packaged: '/vortex/hw/syn/xilinx/xrt/loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/src/VX_bypass_buffer.sv'.
+WARNING: [IP_Flow 19-3833] Unreferenced file from the top module is not packaged: '/vortex/hw/syn/xilinx/xrt/loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/src/VX_local_mem_top.sv'.
+WARNING: [IP_Flow 19-3833] Unreferenced file from the top module is not packaged: '/vortex/hw/syn/xilinx/xrt/loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/src/VX_sfu_perf_if.sv'.
+WARNING: [IP_Flow 19-3833] Unreferenced file from the top module is not packaged: '/vortex/hw/syn/xilinx/xrt/loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/src/VX_scope_tap.sv'.
+WARNING: [IP_Flow 19-3833] Unreferenced file from the top module is not packaged: '/vortex/hw/syn/xilinx/xrt/loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/src/VX_mem_perf_if.sv'.
+WARNING: [IP_Flow 19-3833] Unreferenced file from the top module is not packaged: '/vortex/hw/syn/xilinx/xrt/loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/src/VX_scoreboard_if.sv'.
+WARNING: [IP_Flow 19-3833] Unreferenced file from the top module is not packaged: '/vortex/hw/syn/xilinx/xrt/loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/src/VX_mux.sv'.
+WARNING: [IP_Flow 19-3833] Unreferenced file from the top module is not packaged: '/vortex/hw/syn/xilinx/xrt/loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/src/VX_gbar_unit.sv'.
+WARNING: [IP_Flow 19-3833] Unreferenced file from the top module is not packaged: '/vortex/hw/syn/xilinx/xrt/loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/src/VX_avs_adapter.sv'.
+WARNING: [IP_Flow 19-3833] Unreferenced file from the top module is not packaged: '/vortex/hw/syn/xilinx/xrt/loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/src/VX_gbar_bus_if.sv'.
+WARNING: [IP_Flow 19-3833] Unreferenced file from the top module is not packaged: '/vortex/hw/syn/xilinx/xrt/loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/src/VX_gbar_arb.sv'.
+WARNING: [IP_Flow 19-3833] Unreferenced file from the top module is not packaged: '/vortex/hw/syn/xilinx/xrt/loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/src/VX_scoreboard.sv'.
+WARNING: [IP_Flow 19-3833] Unreferenced file from the top module is not packaged: '/vortex/hw/syn/xilinx/xrt/loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/src/VX_divider.sv'.
+WARNING: [IP_Flow 19-3833] Unreferenced file from the top module is not packaged: '/vortex/hw/syn/xilinx/xrt/loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/src/VX_mem_switch.sv'.
+INFO: [IP_Flow 19-5654] Module 'vortex_afu' uses SystemVerilog sources with a Verilog top file. These SystemVerilog files will not be analysed by the packager.
+INFO: [IP_Flow 19-5107] Inferred bus interface 'm_axi_mem_0' of definition 'xilinx.com:interface:aximm:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 's_axi_ctrl' of definition 'xilinx.com:interface:aximm:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'ap_rst_n' of definition 'xilinx.com:signal:reset:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'ap_clk' of definition 'xilinx.com:signal:clock:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'interrupt' of definition 'xilinx.com:signal:interrupt:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-4728] Bus Interface 'ap_rst_n': Added interface parameter 'POLARITY' with value 'ACTIVE_LOW'.
+INFO: [IP_Flow 19-4728] Bus Interface 'interrupt': Added interface parameter 'SENSITIVITY' with value 'LEVEL_HIGH'.
+INFO: [IP_Flow 19-4728] Bus Interface 'ap_clk': Added interface parameter 'ASSOCIATED_RESET' with value 'ap_rst_n'.
+WARNING: [IP_Flow 19-3158] Bus Interface 'm_axi_mem_0': FREQ_HZ bus parameter missing from AXI interface when interface is not associated to a clock.
+WARNING: [IP_Flow 19-3158] Bus Interface 's_axi_ctrl': FREQ_HZ bus parameter missing from AXI interface when interface is not associated to a clock.
+WARNING: [IP_Flow 19-3157] Bus Interface 'ap_rst_n': Bus parameter POLARITY is ACTIVE_LOW but port 'ap_rst_n' is not *resetn - please double check the POLARITY setting.
+WARNING: [IP_Flow 19-5661] Bus Interface 'ap_clk' does not have any bus interfaces associated with it.
+INFO: [IP_Flow 19-2181] Payment Required is not set for this core.
+INFO: [IP_Flow 19-2187] The Product Guide file is missing.
+## ipx::unload_core $path_to_packaged/component.xml
+## ipx::edit_ip_in_project -upgrade true -name tmp_edit_project -directory $path_to_packaged $path_to_packaged/component.xml
+INFO: [IP_Flow 19-795] Syncing license key meta-data
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/opt/Xilinx/Vivado/2021.1/patches/AR76780_Vivado_2021_1_preliminary_rev1/vivado/data/ip'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/opt/Xilinx/Vivado/2021.1/data/ip'.
+## set core [ipx::current_core]
+## set_property core_revision 2 $core
+## foreach up [ipx::get_user_parameters] {
+##   ipx::remove_user_parameter [get_property NAME $up] $core
+## }
+## ipx::associate_bus_interfaces -busif s_axi_ctrl -clock ap_clk $core
+INFO: [IP_Flow 19-4728] Bus Interface 'ap_clk': Added interface parameter 'ASSOCIATED_BUSIF' with value 's_axi_ctrl'.
+## for {set i 0} {$i < 1} {incr i} {
+##     ipx::associate_bus_interfaces -busif m_axi_mem_$i -clock ap_clk $core
+## }
+## set mem_map [::ipx::add_memory_map -quiet "s_axi_ctrl" $core]
+## set addr_block [::ipx::add_address_block -quiet "reg0" $mem_map]
+## set reg [::ipx::add_register "CTRL" $addr_block]
+## set_property description    "Control signals"    $reg
+## set_property address_offset 0x000 $reg
+## set_property size           32    $reg
+## set field [ipx::add_field AP_START $reg]
+## set_property ACCESS {read-write} $field
+## set_property BIT_OFFSET {0} $field
+## set_property BIT_WIDTH {1} $field
+## set_property DESCRIPTION {Control signal Register for 'ap_start'.} $field
+## set_property MODIFIED_WRITE_VALUE {modify} $field
+## set field [ipx::add_field AP_DONE $reg]
+## set_property ACCESS {read-only} $field
+## set_property BIT_OFFSET {1} $field
+## set_property BIT_WIDTH {1} $field
+## set_property DESCRIPTION {Control signal Register for 'ap_done'.} $field
+## set_property READ_ACTION {modify} $field
+## set field [ipx::add_field AP_IDLE $reg]
+## set_property ACCESS {read-only} $field
+## set_property BIT_OFFSET {2} $field
+## set_property BIT_WIDTH {1} $field
+## set_property DESCRIPTION {Control signal Register for 'ap_idle'.} $field
+## set_property READ_ACTION {modify} $field
+## set field [ipx::add_field AP_READY $reg]
+## set_property ACCESS {read-only} $field
+## set_property BIT_OFFSET {3} $field
+## set_property BIT_WIDTH {1} $field
+## set_property DESCRIPTION {Control signal Register for 'ap_ready'.} $field
+## set_property READ_ACTION {modify} $field
+## set field [ipx::add_field RESERVED_1 $reg]
+## set_property ACCESS {read-only} $field
+## set_property BIT_OFFSET {4} $field
+## set_property BIT_WIDTH {3} $field
+## set_property DESCRIPTION {Reserved.  0s on read.} $field
+## set_property READ_ACTION {modify} $field
+## set field [ipx::add_field AUTO_RESTART $reg]
+## set_property ACCESS {read-write} $field
+## set_property BIT_OFFSET {7} $field
+## set_property BIT_WIDTH {1} $field
+## set_property DESCRIPTION {Control signal Register for 'auto_restart'.} $field
+## set_property MODIFIED_WRITE_VALUE {modify} $field
+## set field [ipx::add_field RESERVED_2 $reg]
+## set_property ACCESS {read-only} $field
+## set_property BIT_OFFSET {8} $field
+## set_property BIT_WIDTH {24} $field
+## set_property DESCRIPTION {Reserved.  0s on read.} $field
+## set_property READ_ACTION {modify} $field
+## set reg [::ipx::add_register "GIER" $addr_block]
+## set_property description    "Global Interrupt Enable Register"    $reg
+## set_property address_offset 0x004 $reg
+## set_property size           32    $reg
+## set reg [::ipx::add_register "IP_IER" $addr_block]
+## set_property description    "IP Interrupt Enable Register"    $reg
+## set_property address_offset 0x008 $reg
+## set_property size           32    $reg
+## set reg [::ipx::add_register "IP_ISR" $addr_block]
+## set_property description    "IP Interrupt Status Register"    $reg
+## set_property address_offset 0x00C $reg
+## set_property size           32    $reg
+## set reg [::ipx::add_register -quiet "DEV" $addr_block]
+## set_property address_offset 0x010 $reg
+## set_property size           [expr {8*8}]   $reg
+## set reg [::ipx::add_register -quiet "ISA" $addr_block]
+## set_property address_offset 0x01C $reg
+## set_property size           [expr {8*8}]   $reg
+## set reg [::ipx::add_register -quiet "DCR" $addr_block]
+## set_property address_offset 0x028 $reg
+## set_property size           [expr {8*8}]   $reg
+## set reg [::ipx::add_register -quiet "SCP" $addr_block]
+## set_property address_offset 0x034 $reg
+## set_property size           [expr {8*8}]   $reg
+## for {set i 0} {$i < 1} {incr i} {
+##     set reg [::ipx::add_register -quiet "MEM_$i" $addr_block]
+##     set_property address_offset [expr {0x040 + $i * 12}] $reg
+##     set_property size           [expr {8*8}]   $reg
+##     set regparam [::ipx::add_register_parameter -quiet {ASSOCIATED_BUSIF} $reg] 
+##     set_property value m_axi_mem_$i $regparam
+## }
+## set_property slave_memory_map_ref "s_axi_ctrl" [::ipx::get_bus_interfaces -of $core "s_axi_ctrl"]
+## set_property xpm_libraries {XPM_CDC XPM_MEMORY XPM_FIFO} $core
+## set_property sdx_kernel true $core
+## set_property sdx_kernel_type rtl $core
+## set_property supported_families { } $core
+## set_property auto_family_support_level level_2 $core
+## ipx::create_xgui_files $core
+## ipx::update_checksums $core
+## ipx::check_integrity -kernel $core
+WARNING: [IP_Flow 19-3157] Bus Interface 'ap_rst_n': Bus parameter POLARITY is ACTIVE_LOW but port 'ap_rst_n' is not *resetn - please double check the POLARITY setting.
+INFO: [IP_Flow 19-2181] Payment Required is not set for this core.
+INFO: [IP_Flow 19-2187] The Product Guide file is missing.
+INFO: [Ipptcl 7-1486] check_integrity: Integrity check passed.
+## ipx::save_core $core
+## close_project -delete
+# package_xo -xo_path ${xoname} -kernel_name ${krnl_name} -ip_directory "${build_dir}/xo/packaged_kernel"
+WARNING: [Vivado 12-4404] The CPU emulation flow in v++ is only supported when using a packaged XO file that contains C-model files, none were found.
+WARNING: [IP_Flow 19-3157] Bus Interface 'ap_rst_n': Bus parameter POLARITY is ACTIVE_LOW but port 'ap_rst_n' is not *resetn - please double check the POLARITY setting.
+INFO: [IP_Flow 19-2181] Payment Required is not set for this core.
+INFO: [IP_Flow 19-2187] The Product Guide file is missing.
+INFO: [Ipptcl 7-1486] check_integrity: Integrity check passed.
+INFO: [Common 17-206] Exiting Vivado at Fri Jan 31 15:08:54 2025...
+mkdir -p loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/bin; cd loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw; "/opt/Xilinx/Vitis/2021.1"/bin/v++ --link --target hw --platform xilinx_u50_gen3x16_xdma_201920_3 --save-temps --no_ip_cache --vivado.synth.jobs 8 --vivado.impl.jobs 8 --connectivity.sp vortex_afu_1.m_axi_mem_0:HBM[0:15] --report_level 2 --config /vortex/hw/syn/xilinx/xrt/vitis.ini --optimize 3 -o ../loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/bin/vortex_afu.xclbin ../loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/bin/vortex_afu.xo
+Option Map File Used: '/opt/Xilinx/Vitis/2021.1/data/vitis/vpp/optMap.xml'
+
+****** v++ v2021.1 (64-bit)
+  **** SW Build 3246112 on 2021-06-09-14:19:56
+    ** Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+
+INFO: [v++ 60-1306] Additional information associated with this v++ link can be found at:
+	Reports: /vortex/hw/syn/xilinx/xrt/loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/_x/reports/link
+	Log files: /vortex/hw/syn/xilinx/xrt/loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/_x/logs/link
+Running Dispatch Server on port: 39559
+INFO: [v++ 60-1548] Creating build summary session with primary output /vortex/hw/syn/xilinx/xrt/loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/bin/vortex_afu.xclbin.link_summary, at Fri Jan 31 15:09:21 2025
+INFO: [v++ 60-1316] Initiating connection to rulecheck server, at Fri Jan 31 15:09:21 2025
+Running Rule Check Server on port:39891
+INFO: [v++ 60-1315] Creating rulecheck session with output '/vortex/hw/syn/xilinx/xrt/loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/_x/reports/link/v++_link_vortex_afu_guidance.html', at Fri Jan 31 15:09:23 2025
+INFO: [v++ 60-895]   Target platform: /opt/xilinx/platforms/xilinx_u50_gen3x16_xdma_201920_3/xilinx_u50_gen3x16_xdma_201920_3.xpfm
+INFO: [v++ 60-1578]   This platform contains Xilinx Shell Archive '/opt/xilinx/platforms/xilinx_u50_gen3x16_xdma_201920_3/hw/hw.xsa'
+INFO: [v++ 74-78] Compiler Version string: 2021.1
+INFO: [v++ 60-1302] Platform 'xilinx_u50_gen3x16_xdma_201920_3.xpfm' has been explicitly enabled for this release.
+INFO: [v++ 60-629] Linking for hardware target
+INFO: [v++ 60-423]   Target device: xilinx_u50_gen3x16_xdma_201920_3
+INFO: [v++ 60-1332] Run 'run_link' status: Not started
+INFO: [v++ 60-1443] [15:09:28] Run run_link: Step system_link: Started
+INFO: [v++ 60-1453] Command Line: system_link --xo /vortex/hw/syn/xilinx/xrt/loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/bin/vortex_afu.xo -keep --config /vortex/hw/syn/xilinx/xrt/loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/_x/link/int/syslinkConfig.ini --xpfm /opt/xilinx/platforms/xilinx_u50_gen3x16_xdma_201920_3/xilinx_u50_gen3x16_xdma_201920_3.xpfm --target hw --output_dir /vortex/hw/syn/xilinx/xrt/loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/_x/link/int --temp_dir /vortex/hw/syn/xilinx/xrt/loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/_x/link/sys_link
+INFO: [v++ 60-1454] Run Directory: /vortex/hw/syn/xilinx/xrt/loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/_x/link/run_link
+INFO: [SYSTEM_LINK 60-1316] Initiating connection to rulecheck server, at Fri Jan 31 15:09:32 2025
+INFO: [SYSTEM_LINK 82-70] Extracting xo v3 file /vortex/hw/syn/xilinx/xrt/loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/bin/vortex_afu.xo
+INFO: [SYSTEM_LINK 82-53] Creating IP database /vortex/hw/syn/xilinx/xrt/loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/_x/link/sys_link/_sysl/.cdb/xd_ip_db.xml
+INFO: [SYSTEM_LINK 82-38] [15:09:32] build_xd_ip_db started: /opt/Xilinx/Vitis/2021.1/bin/build_xd_ip_db -ip_search 0  -sds-pf /vortex/hw/syn/xilinx/xrt/loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/_x/link/sys_link/hw.hpfm -clkid 0 -ip /vortex/hw/syn/xilinx/xrt/loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/_x/link/sys_link/iprepo/xilinx_com_RTLKernel_vortex_afu_1_0,vortex_afu -o /vortex/hw/syn/xilinx/xrt/loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/_x/link/sys_link/_sysl/.cdb/xd_ip_db.xml
+INFO: [SYSTEM_LINK 82-37] [15:09:42] build_xd_ip_db finished successfully
+Time (s): cpu = 00:00:13 ; elapsed = 00:00:11 . Memory (MB): peak = 1940.996 ; gain = 0.000 ; free physical = 23807 ; free virtual = 77781
+INFO: [SYSTEM_LINK 82-51] Create system connectivity graph
+INFO: [SYSTEM_LINK 82-102] Applying explicit connections to the system connectivity graph: /vortex/hw/syn/xilinx/xrt/loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/_x/link/sys_link/cfgraph/cfgen_cfgraph.xml
+INFO: [SYSTEM_LINK 82-38] [15:09:43] cfgen started: /opt/Xilinx/Vitis/2021.1/bin/cfgen  -sp vortex_afu_1.m_axi_mem_0:HBM[0:15] -dmclkid 0 -r /vortex/hw/syn/xilinx/xrt/loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/_x/link/sys_link/_sysl/.cdb/xd_ip_db.xml -o /vortex/hw/syn/xilinx/xrt/loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/_x/link/sys_link/cfgraph/cfgen_cfgraph.xml
+INFO: [CFGEN 83-0] Kernel Specs: 
+INFO: [CFGEN 83-0]   kernel: vortex_afu, num: 1  {vortex_afu_1}
+INFO: [CFGEN 83-0] Port Specs: 
+INFO: [CFGEN 83-0]   kernel: vortex_afu_1, k_port: m_axi_mem_0, sptag: HBM[0:15]
+INFO: [CFGEN 83-2228] Creating mapping for argument vortex_afu_1.MEM_0 to HBM[0:15] for directive vortex_afu_1.m_axi_mem_0:HBM[0:15]
+INFO: [SYSTEM_LINK 82-37] [15:09:47] cfgen finished successfully
+Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 1940.996 ; gain = 0.000 ; free physical = 23773 ; free virtual = 77748
+INFO: [SYSTEM_LINK 82-52] Create top-level block diagram
+INFO: [SYSTEM_LINK 82-38] [15:09:47] cf2bd started: /opt/Xilinx/Vitis/2021.1/bin/cf2bd  --linux --trace_buffer 1024 --input_file /vortex/hw/syn/xilinx/xrt/loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/_x/link/sys_link/cfgraph/cfgen_cfgraph.xml --ip_db /vortex/hw/syn/xilinx/xrt/loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/_x/link/sys_link/_sysl/.cdb/xd_ip_db.xml --cf_name dr --working_dir /vortex/hw/syn/xilinx/xrt/loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/_x/link/sys_link/_sysl/.xsd --temp_dir /vortex/hw/syn/xilinx/xrt/loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/_x/link/sys_link --output_dir /vortex/hw/syn/xilinx/xrt/loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/_x/link/int --target_bd ulp.bd
+INFO: [CF2BD 82-31] Launching cf2xd: cf2xd -linux -trace-buffer 1024 -i /vortex/hw/syn/xilinx/xrt/loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/_x/link/sys_link/cfgraph/cfgen_cfgraph.xml -r /vortex/hw/syn/xilinx/xrt/loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/_x/link/sys_link/_sysl/.cdb/xd_ip_db.xml -o dr.xml
+INFO: [CF2BD 82-28] cf2xd finished successfully
+INFO: [CF2BD 82-31] Launching cf_xsd: cf_xsd -disable-address-gen -bd ulp.bd -dn dr -dp /vortex/hw/syn/xilinx/xrt/loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/_x/link/sys_link/_sysl/.xsd
+INFO: [CF2BD 82-28] cf_xsd finished successfully
+INFO: [SYSTEM_LINK 82-37] [15:09:50] cf2bd finished successfully
+Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 1940.996 ; gain = 0.000 ; free physical = 23728 ; free virtual = 77719
+INFO: [v++ 60-1441] [15:09:50] Run run_link: Step system_link: Completed
+Time (s): cpu = 00:00:24 ; elapsed = 00:00:23 . Memory (MB): peak = 1898.219 ; gain = 0.000 ; free physical = 23765 ; free virtual = 77756
+INFO: [v++ 60-1443] [15:09:50] Run run_link: Step cf2sw: Started
+INFO: [v++ 60-1453] Command Line: cf2sw -sdsl /vortex/hw/syn/xilinx/xrt/loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/_x/link/int/sdsl.dat -rtd /vortex/hw/syn/xilinx/xrt/loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/_x/link/int/cf2sw.rtd -nofilter /vortex/hw/syn/xilinx/xrt/loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/_x/link/int/cf2sw_full.rtd -xclbin /vortex/hw/syn/xilinx/xrt/loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/_x/link/int/xclbin_orig.xml -o /vortex/hw/syn/xilinx/xrt/loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/_x/link/int/xclbin_orig.1.xml
+INFO: [v++ 60-1454] Run Directory: /vortex/hw/syn/xilinx/xrt/loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/_x/link/run_link
+INFO: [v++ 60-1441] [15:09:54] Run run_link: Step cf2sw: Completed
+Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 1898.219 ; gain = 0.000 ; free physical = 23758 ; free virtual = 77750
+INFO: [v++ 60-1443] [15:09:54] Run run_link: Step rtd2_system_diagram: Started
+INFO: [v++ 60-1453] Command Line: rtd2SystemDiagram
+INFO: [v++ 60-1454] Run Directory: /vortex/hw/syn/xilinx/xrt/loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/_x/link/run_link
+INFO: [v++ 60-1441] [15:09:54] Run run_link: Step rtd2_system_diagram: Completed
+Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.31 . Memory (MB): peak = 1898.219 ; gain = 0.000 ; free physical = 23743 ; free virtual = 77734
+INFO: [v++ 60-1443] [15:09:54] Run run_link: Step vpl: Started
+INFO: [v++ 60-1453] Command Line: vpl -t hw -f xilinx_u50_gen3x16_xdma_201920_3 --no_ip_cache --remote_ip_cache /vortex/hw/syn/xilinx/xrt/loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/.ipcache -s --output_dir /vortex/hw/syn/xilinx/xrt/loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/_x/link/int --log_dir /vortex/hw/syn/xilinx/xrt/loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/_x/logs/link --report_dir /vortex/hw/syn/xilinx/xrt/loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/_x/reports/link --config /vortex/hw/syn/xilinx/xrt/loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/_x/link/int/vplConfig.ini -k /vortex/hw/syn/xilinx/xrt/loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/_x/link/int/kernel_info.dat --webtalk_flag Vitis --temp_dir /vortex/hw/syn/xilinx/xrt/loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/_x/link --no-info --iprepo /vortex/hw/syn/xilinx/xrt/loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/_x/link/int/xo/ip_repo/xilinx_com_RTLKernel_vortex_afu_1_0 --messageDb /vortex/hw/syn/xilinx/xrt/loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/_x/link/run_link/vpl.pb /vortex/hw/syn/xilinx/xrt/loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/_x/link/int/dr.bd.tcl
+INFO: [v++ 60-1454] Run Directory: /vortex/hw/syn/xilinx/xrt/loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/_x/link/run_link
+
+****** vpl v2021.1 (64-bit)
+  **** SW Build 3246112 on 2021-06-09-14:19:56
+    ** Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+
+INFO: [VPL 60-839] Read in kernel information from file '/vortex/hw/syn/xilinx/xrt/loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/_x/link/int/kernel_info.dat'.
+INFO: [VPL 74-78] Compiler Version string: 2021.1
+INFO: [VPL 60-423]   Target device: xilinx_u50_gen3x16_xdma_201920_3
+INFO: [VPL 60-1032] Extracting hardware platform to /vortex/hw/syn/xilinx/xrt/loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/_x/link/vivado/vpl/.local/hw_platform
+[15:10:28] Run vpl: Step create_project: Started
+Creating Vivado project.
+[15:10:30] Run vpl: Step create_project: Completed
+[15:10:30] Run vpl: Step create_bd: Started
+[15:11:27] Run vpl: Step create_bd: Completed
+[15:11:27] Run vpl: Step update_bd: Started
+[15:11:27] Run vpl: Step update_bd: Completed
+[15:11:27] Run vpl: Step generate_target: Started
+[15:12:26] Run vpl: Step generate_target: Completed
+[15:12:26] Run vpl: Step config_hw_runs: Started
+[15:12:43] Run vpl: Step config_hw_runs: Completed
+[15:12:43] Run vpl: Step synth: Started
+[15:13:15] Block-level synthesis in progress, 0 of 82 jobs complete, 8 jobs running.
+[15:13:45] Block-level synthesis in progress, 0 of 82 jobs complete, 8 jobs running.
+[15:14:15] Block-level synthesis in progress, 1 of 82 jobs complete, 7 jobs running.
+[15:14:46] Block-level synthesis in progress, 8 of 82 jobs complete, 1 job running.
+[15:15:16] Block-level synthesis in progress, 8 of 82 jobs complete, 6 jobs running.
+[15:15:46] Block-level synthesis in progress, 8 of 82 jobs complete, 8 jobs running.
+[15:16:16] Block-level synthesis in progress, 10 of 82 jobs complete, 6 jobs running.
+[15:16:47] Block-level synthesis in progress, 14 of 82 jobs complete, 4 jobs running.
+[15:17:17] Block-level synthesis in progress, 14 of 82 jobs complete, 7 jobs running.
+[15:17:47] Block-level synthesis in progress, 15 of 82 jobs complete, 7 jobs running.
+[15:18:18] Block-level synthesis in progress, 18 of 82 jobs complete, 5 jobs running.
+[15:18:48] Block-level synthesis in progress, 21 of 82 jobs complete, 5 jobs running.
+[15:19:18] Block-level synthesis in progress, 21 of 82 jobs complete, 8 jobs running.
+[15:19:49] Block-level synthesis in progress, 24 of 82 jobs complete, 5 jobs running.
+[15:20:19] Block-level synthesis in progress, 27 of 82 jobs complete, 3 jobs running.
+[15:20:49] Block-level synthesis in progress, 29 of 82 jobs complete, 6 jobs running.
+[15:21:20] Block-level synthesis in progress, 29 of 82 jobs complete, 8 jobs running.
+[15:21:50] Block-level synthesis in progress, 32 of 82 jobs complete, 5 jobs running.
+[15:22:21] Block-level synthesis in progress, 35 of 82 jobs complete, 3 jobs running.
+[15:22:51] Block-level synthesis in progress, 36 of 82 jobs complete, 6 jobs running.
+[15:23:21] Block-level synthesis in progress, 36 of 82 jobs complete, 8 jobs running.
+[15:23:52] Block-level synthesis in progress, 37 of 82 jobs complete, 7 jobs running.
+[15:24:22] Block-level synthesis in progress, 42 of 82 jobs complete, 3 jobs running.
+[15:24:53] Block-level synthesis in progress, 42 of 82 jobs complete, 7 jobs running.
+[15:25:23] Block-level synthesis in progress, 43 of 82 jobs complete, 7 jobs running.
+[15:25:53] Block-level synthesis in progress, 45 of 82 jobs complete, 6 jobs running.
+[15:26:24] Block-level synthesis in progress, 49 of 82 jobs complete, 4 jobs running.
+[15:26:54] Block-level synthesis in progress, 49 of 82 jobs complete, 8 jobs running.
+[15:27:25] Block-level synthesis in progress, 51 of 82 jobs complete, 6 jobs running.
+[15:27:55] Block-level synthesis in progress, 55 of 82 jobs complete, 4 jobs running.
+[15:28:26] Block-level synthesis in progress, 56 of 82 jobs complete, 7 jobs running.
+[15:28:56] Block-level synthesis in progress, 56 of 82 jobs complete, 8 jobs running.
+[15:29:27] Block-level synthesis in progress, 61 of 82 jobs complete, 3 jobs running.
+[15:29:58] Block-level synthesis in progress, 64 of 82 jobs complete, 4 jobs running.
+[15:30:28] Block-level synthesis in progress, 64 of 82 jobs complete, 8 jobs running.
+[15:30:59] Block-level synthesis in progress, 66 of 82 jobs complete, 6 jobs running.
+[15:31:29] Block-level synthesis in progress, 69 of 82 jobs complete, 4 jobs running.
+[15:32:00] Block-level synthesis in progress, 72 of 82 jobs complete, 5 jobs running.
+[15:32:31] Block-level synthesis in progress, 72 of 82 jobs complete, 8 jobs running.
+[15:33:01] Block-level synthesis in progress, 75 of 82 jobs complete, 5 jobs running.
+[15:33:32] Block-level synthesis in progress, 78 of 82 jobs complete, 4 jobs running.
+[15:34:02] Block-level synthesis in progress, 79 of 82 jobs complete, 3 jobs running.
+[15:34:33] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[15:35:04] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[15:35:34] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[15:36:05] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[15:36:36] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[15:37:06] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[15:37:37] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[15:38:07] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[15:38:38] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[15:39:09] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[15:39:39] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[15:40:10] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[15:40:41] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[15:41:11] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[15:41:42] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[15:42:13] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[15:42:43] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[15:43:14] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[15:43:44] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[15:44:15] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[15:44:45] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[15:45:16] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[15:45:47] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[15:46:18] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[15:46:48] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[15:47:19] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[15:47:49] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[15:48:20] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[15:48:51] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[15:49:21] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[15:49:51] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[15:50:22] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[15:50:52] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[15:51:23] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[15:51:54] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[15:52:25] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[15:52:55] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[15:53:26] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[15:53:56] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[15:54:27] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[15:54:58] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[15:55:28] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[15:55:59] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[15:56:30] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[15:57:01] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[15:57:31] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[15:58:02] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[15:58:33] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[15:59:04] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[15:59:34] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:00:05] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:00:35] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:01:06] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:01:37] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:02:08] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:02:38] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:03:09] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:03:39] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:04:10] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:04:41] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:05:11] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:05:42] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:06:13] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:06:43] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:07:14] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:07:45] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:08:15] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:08:46] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:09:17] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:09:48] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:10:18] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:10:49] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:11:19] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:11:50] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:12:21] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:12:51] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:13:22] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:13:52] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:14:23] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:14:54] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:15:24] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:15:55] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:16:26] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:16:57] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:17:27] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:17:58] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:18:29] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:18:59] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:19:30] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:20:01] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:20:31] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:21:02] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:21:33] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:22:03] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:22:34] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:23:04] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:23:35] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:24:06] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:24:37] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:25:07] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:25:38] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:26:09] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:26:40] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:27:10] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:27:41] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:28:12] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:28:42] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:29:13] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:29:43] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:30:14] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:30:44] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:31:15] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:31:45] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:32:16] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:32:47] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:33:17] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:33:48] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:34:18] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:34:49] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:35:20] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:35:50] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:36:21] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:36:52] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:37:22] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:37:53] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:38:23] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:38:54] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:39:24] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:39:55] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:40:26] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:40:56] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:41:27] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:41:58] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:42:28] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:42:59] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:43:30] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:44:01] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:44:31] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:45:02] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:45:33] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:46:03] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:46:34] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:47:05] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:47:35] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:48:06] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:48:37] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:49:08] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:49:38] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:50:09] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:50:40] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:51:11] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:51:41] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:52:12] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:52:43] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:53:14] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:53:44] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:54:15] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:54:46] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:55:17] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:55:47] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:56:18] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:56:49] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:57:20] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:57:50] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:58:21] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:58:52] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:59:23] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[16:59:53] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[17:00:24] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[17:00:55] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[17:01:25] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[17:01:56] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[17:02:27] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[17:02:58] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[17:03:29] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[17:04:00] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[17:04:30] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[17:05:01] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[17:05:31] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[17:06:02] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[17:06:33] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[17:07:04] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[17:07:35] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[17:08:06] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[17:08:36] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[17:09:07] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[17:09:38] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[17:10:08] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[17:10:39] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[17:11:10] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[17:11:41] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[17:12:12] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[17:12:42] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[17:13:13] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[17:13:44] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[17:14:15] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[17:14:46] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[17:15:17] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[17:15:47] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[17:16:18] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[17:16:49] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[17:17:19] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[17:17:50] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[17:18:21] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[17:18:52] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[17:19:22] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[17:19:53] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[17:20:24] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[17:20:55] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[17:21:26] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[17:21:56] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[17:22:27] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[17:22:58] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[17:23:28] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[17:23:59] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[17:24:30] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[17:25:01] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[17:25:31] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[17:26:02] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[17:26:33] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[17:27:04] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[17:27:34] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[17:28:05] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[17:28:36] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[17:29:06] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[17:29:37] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[17:30:08] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[17:30:38] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[17:31:09] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[17:31:40] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[17:32:11] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[17:32:42] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[17:33:12] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[17:33:43] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[17:34:13] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[17:34:44] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[17:35:15] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[17:35:46] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[17:36:17] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[17:36:48] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[17:37:19] Block-level synthesis in progress, 81 of 82 jobs complete, 1 job running.
+[17:37:50] Block-level synthesis in progress, 82 of 82 jobs complete, 0 jobs running.
+[17:38:20] Top-level synthesis in progress.
+[17:38:51] Top-level synthesis in progress.
+[17:39:22] Top-level synthesis in progress.
+[17:39:41] Run vpl: Step synth: Completed
+[17:39:41] Run vpl: Step impl: Started
+[18:04:22] Finished 2nd of 6 tasks (FPGA linking synthesized kernels to platform). Elapsed time: 02h 54m 24s 
+
+[18:04:22] Starting logic optimization..
+[18:07:58] Phase 1 Retarget
+[18:09:30] Phase 2 Constant propagation
+[18:10:01] Phase 3 Sweep
+[18:12:04] Phase 4 BUFG optimization
+[18:13:05] Phase 5 Shift Register Optimization
+[18:13:36] Phase 6 Post Processing Netlist
+[18:46:54] Finished 3rd of 6 tasks (FPGA logic optimization). Elapsed time: 00h 42m 32s 
+
+[18:46:54] Starting logic placement..
+[18:49:27] Phase 1 Placer Initialization
+[18:49:27] Phase 1.1 Placer Initialization Netlist Sorting
+[18:54:03] Phase 1.2 IO Placement/ Clock Placement/ Build Placer Device
+[18:57:37] Phase 1.3 Build Placer Netlist Model
+[19:05:47] Phase 1.4 Constrain Clocks/Macros
+[19:07:19] Phase 2 Global Placement
+[19:07:19] Phase 2.1 Floorplanning
+[19:18:02] Phase 2.1.1 Partition Driven Placement
+[19:18:02] Phase 2.1.1.1 PBP: Partition Driven Placement
+[19:41:01] Phase 2.1.1.2 PBP: Clock Region Placement
+[19:44:37] Phase 2.1.1.3 PBP: Compute Congestion
+[19:45:08] Phase 2.1.1.4 PBP: UpdateTiming
+[19:46:41] Phase 2.2 Physical Synthesis After Floorplan
+[19:50:49] Phase 2.3 Update Timing before SLR Path Opt
+[19:51:20] Phase 2.4 Post-Processing in Floorplanning
+[19:51:20] Phase 2.5 Global Placement Core
+[21:02:12] Phase 2.5.1 Physical Synthesis In Placer
+[21:52:30] Phase 3 Detail Placement
+[21:52:30] Phase 3.1 Commit Multi Column Macros
+[21:53:32] Phase 3.2 Commit Most Macros & LUTRAMs
+[22:01:49] Phase 3.3 Small Shape DP
+[22:01:49] Phase 3.3.1 Small Shape Clustering
+[22:09:03] Phase 3.3.2 Flow Legalize Slice Clusters
+[22:09:03] Phase 3.3.3 Slice Area Swap
+[22:39:07] Phase 3.4 Place Remaining
+[22:39:38] Phase 3.5 Re-assign LUT pins
+[22:43:16] Phase 3.6 Pipeline Register Optimization
+[22:43:47] Phase 3.7 Fast Optimization
+[22:49:59] Phase 4 Post Placement Optimization and Clean-Up
+[22:49:59] Phase 4.1 Post Commit Optimization
+[22:54:39] Phase 4.1.1 Post Placement Optimization
+[22:55:10] Phase 4.1.1.1 BUFG Insertion
+[22:55:10] Phase 1 Physical Synthesis Initialization
+[22:57:46] Phase 4.1.1.2 BUFG Replication
+[22:58:17] Phase 4.1.1.3 Post Placement Timing Optimization
+[23:09:09] Phase 4.1.1.4 Replication
+[00:06:45] Phase 4.2 Post Placement Cleanup
+[00:07:16] Phase 4.3 Placer Reporting
+[00:07:16] Phase 4.3.1 Print Estimated Congestion
+[00:08:19] Phase 4.4 Final Placement Cleanup
+[01:39:10] Finished 4th of 6 tasks (FPGA logic placement). Elapsed time: 06h 52m 16s 
+
+[01:39:10] Starting logic routing..
+[01:41:46] Phase 1 Build RT Design
+[01:49:34] Phase 2 Router Initialization
+[01:49:34] Phase 2.1 Fix Topology Constraints
+[01:55:47] Phase 2.2 Pre Route Cleanup
+[01:56:49] Phase 2.3 Global Clock Net Routing
+[01:59:25] Phase 2.4 Update Timing
+[02:13:57] Phase 2.5 Update Timing for Bus Skew
+[02:13:57] Phase 2.5.1 Update Timing
+[02:19:08] Phase 3 Initial Routing
+[02:19:08] Phase 3.1 Global Routing
+[02:19:08] Phase 3.1.1 SLL Assignment
+[02:53:24] Phase 3.2 Update Timing
+[03:14:41] Phase 3.3 Update Timing
+[03:34:56] Phase 3.4 Update Timing
+[03:54:10] Phase 3.5 Update Timing
+[04:13:54] Phase 3.6 Update Timing
+[04:24:47] Phase 4 Rip-up And Reroute
+[04:24:47] Phase 4.1 Global Iteration 0
+[04:24:47] Phase 4.1.1 Update Timing
+[04:33:06] Phase 4.2 Global Iteration 1
+[08:05:45] Phase 4.3 Global Iteration 2
+[17:46:19] Phase 5 Delay and Skew Optimization
+[17:46:19] Phase 5.1 Delay CleanUp
+[17:46:51] Phase 5.2 Clock Skew Optimization
+[17:48:24] Phase 6 Post Hold Fix
+[17:48:24] Phase 6.1 Hold Fix Iter
+[17:50:29] Phase 6.2 Additional Hold Fix
+[17:53:37] Phase 7 Leaf Clock Prog Delay Opt
+[17:58:18] Phase 8 Route finalize
+[17:59:20] Phase 9 Verifying routed nets
+[18:00:22] Phase 10 Depositing Routes
+[18:17:10] Run vpl: Step impl: Failed
+[18:17:12] Run vpl: FINISHED. Run Status: impl ERROR
+
+===>The following messages were generated while processing /vortex/hw/syn/xilinx/xrt/loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/_x/link/vivado/vpl/prj/prj.runs/impl_1 :
+ERROR: [VPL 18-1000] Routing results verification failed due to partially-conflicted nets (Up to first 10 of violated nets):  level0_i/ulp/vortex_afu_1/inst/afu_wrap/afu_ctrl/s_axi_ctrl_rdata[0] level0_i/ulp/vortex_afu_1/inst/afu_wrap/afu_ctrl/p_1_out[7] level0_i/ulp/vortex_afu_1/inst/afu_wrap/afu_ctrl/mem_r_reg[0][31]_0[31] level0_i/ulp/vortex_afu_1/inst/afu_wrap/afu_ctrl/mem_r_reg[0][31]_0[30] level0_i/ulp/vortex_afu_1/inst/afu_wrap/afu_ctrl/mem_r_reg[0][31]_0[29] level0_i/ulp/vortex_afu_1/inst/afu_wrap/afu_ctrl/mem_r_reg[0][31]_0[28] level0_i/ulp/vortex_afu_1/inst/afu_wrap/afu_ctrl/mem_r_reg[0][31]_0[26] level0_i/ulp/vortex_afu_1/inst/afu_wrap/afu_ctrl/mem_r_reg[0][31]_0[25] level0_i/ulp/vortex_afu_1/inst/afu_wrap/afu_ctrl/mem_r_reg[0][31]_0[24] level0_i/ulp/vortex_afu_1/inst/afu_wrap/afu_ctrl/mem_r_reg[0][31]_0[22] 
+ERROR: [VPL 60-773] In '/vortex/hw/syn/xilinx/xrt/loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/_x/link/vivado/vpl/vivado.log', caught Tcl error:  problem implementing dynamic region, impl_1: route_design ERROR, please look at the run log file '/vortex/hw/syn/xilinx/xrt/loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/_x/link/vivado/vpl/prj/prj.runs/impl_1/runme.log' for more information
+WARNING: [VPL 60-732] Link warning: No monitor points found for BD automation.
+ERROR: [VPL 60-704] Integration error, problem implementing dynamic region, impl_1: route_design ERROR, please look at the run log file '/vortex/hw/syn/xilinx/xrt/loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/_x/link/vivado/vpl/prj/prj.runs/impl_1/runme.log' for more information
+ERROR: [VPL 60-1328] Vpl run 'vpl' failed
+ERROR: [VPL 60-806] Failed to finish platform linker
+INFO: [v++ 60-1442] [18:17:17] Run run_link: Step vpl: Failed
+Time (s): cpu = 00:50:15 ; elapsed = 27:07:23 . Memory (MB): peak = 1898.219 ; gain = 0.000 ; free physical = 49194 ; free virtual = 98120
+ERROR: [v++ 60-661] v++ link run 'run_link' failed
+ERROR: [v++ 60-626] Kernel link failed to complete
+ERROR: [v++ 60-703] Failed to finish linking
+INFO: [v++ 60-1653] Closing dispatch client.
+make: *** [Makefile:170: loog_1iw_1c_16w_32t_16cus_xilinx_u50_gen3x16_xdma_201920_3_hw/bin/vortex_afu.xclbin] Error 1

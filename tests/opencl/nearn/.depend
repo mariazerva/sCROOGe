@@ -1,0 +1,12 @@
+main.o: /vortex/tests/opencl/nearn/main.cc \
+ /vortex/tests/opencl/nearn/nearestNeighbor.h \
+ /opt/pocl/include/CL/opencl.h /opt/pocl/include/CL/cl.h \
+ /opt/pocl/include/CL/cl_version.h /opt/pocl/include/CL/cl_platform.h \
+ /opt/pocl/include/CL/cl_gl.h /opt/pocl/include/CL/cl_ext.h \
+ /opt/pocl/include/CL/cl_ext_pocl.h /vortex/tests/opencl/nearn/clutils.h
+clutils.o: /vortex/tests/opencl/nearn/clutils.cpp \
+ /opt/pocl/include/CL/cl.h /opt/pocl/include/CL/cl_version.h \
+ /opt/pocl/include/CL/cl_platform.h /vortex/tests/opencl/nearn/clutils.h \
+ /vortex/tests/opencl/nearn/utils.h
+utils.o: /vortex/tests/opencl/nearn/utils.cpp \
+ /vortex/tests/opencl/nearn/utils.h

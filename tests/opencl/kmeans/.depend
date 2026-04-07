@@ -1,0 +1,12 @@
+main.o: /vortex/tests/opencl/kmeans/main.cc \
+ /vortex/tests/opencl/kmeans/kmeans.h /opt/pocl/include/CL/cl.h \
+ /opt/pocl/include/CL/cl_version.h /opt/pocl/include/CL/cl_platform.h
+read_input.o: /vortex/tests/opencl/kmeans/read_input.c \
+ /vortex/tests/opencl/kmeans/kmeans.h
+rmse.o: /vortex/tests/opencl/kmeans/rmse.c \
+ /vortex/tests/opencl/kmeans/kmeans.h
+kmeans_clustering.o: /vortex/tests/opencl/kmeans/kmeans_clustering.c \
+ /vortex/tests/opencl/kmeans/kmeans.h
+cluster.o: /vortex/tests/opencl/kmeans/cluster.c \
+ /vortex/tests/opencl/kmeans/kmeans.h
+getopt.o: /vortex/tests/opencl/kmeans/getopt.c

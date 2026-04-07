@@ -1,0 +1,13 @@
+#-----------------------------------------------------------
+# Vitis Analyzer v2021.1 (64-bit)
+# SW Build 3247384 on Thu Jun 10 19:36:07 MDT 2021
+# 
+# Start of session at: Sat Nov  2 21:07:46 2024
+# Process ID: 1076
+# Current directory: /vortex/hw/syn/xilinx/xrt
+# Command line: vitis_analyzer /vortex/hw/syn/xilinx/xrt/build_1iw_1c_16w_32t_xilinx_u50_gen3x16_xdma_201920_3_hw/bin/vortex_afu.xclbin.link_summary
+# Log file: /vortex/hw/syn/xilinx/xrt/vitis_analyzer.log
+# Journal file: /vortex/hw/syn/xilinx/xrt/vitis_analyzer.jou
+#-----------------------------------------------------------
+start_gui
+ERROR: [Common 17-211] Error loading jvm.

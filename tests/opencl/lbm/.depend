@@ -1,0 +1,22 @@
+main.o: /vortex/tests/opencl/lbm/main.cc /opt/pocl/include/CL/cl.h \
+ /opt/pocl/include/CL/cl_version.h /opt/pocl/include/CL/cl_platform.h \
+ /vortex/tests/opencl/lbm/parboil.h \
+ /vortex/tests/opencl/lbm/layout_config.h /vortex/tests/opencl/lbm/lbm.h \
+ /vortex/tests/opencl/lbm/ocl.h /vortex/tests/opencl/lbm/lbm_macros.h \
+ /vortex/tests/opencl/lbm/main.h
+args.o: /vortex/tests/opencl/lbm/args.c \
+ /vortex/tests/opencl/lbm/parboil.h /opt/pocl/include/CL/cl.h \
+ /opt/pocl/include/CL/cl_version.h /opt/pocl/include/CL/cl_platform.h
+parboil_opencl.o: /vortex/tests/opencl/lbm/parboil_opencl.c \
+ /vortex/tests/opencl/lbm/parboil.h /opt/pocl/include/CL/cl.h \
+ /opt/pocl/include/CL/cl_version.h /opt/pocl/include/CL/cl_platform.h
+gpu_info.o: /vortex/tests/opencl/lbm/gpu_info.c \
+ /vortex/tests/opencl/lbm/gpu_info.h
+lbm.o: /vortex/tests/opencl/lbm/lbm.c /opt/pocl/include/CL/cl.h \
+ /opt/pocl/include/CL/cl_version.h /opt/pocl/include/CL/cl_platform.h \
+ /vortex/tests/opencl/lbm/layout_config.h \
+ /vortex/tests/opencl/lbm/lbm_macros.h /vortex/tests/opencl/lbm/ocl.h \
+ /vortex/tests/opencl/lbm/lbm.h /vortex/tests/opencl/lbm/parboil.h
+ocl.o: /vortex/tests/opencl/lbm/ocl.c /opt/pocl/include/CL/cl.h \
+ /opt/pocl/include/CL/cl_version.h /opt/pocl/include/CL/cl_platform.h \
+ /vortex/tests/opencl/lbm/ocl.h

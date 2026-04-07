@@ -1,0 +1,14 @@
+#-----------------------------------------------------------
+# Vivado v2021.1_AR76780 (64-bit)
+# SW Build 3247384 on Thu Jun 10 19:36:07 MDT 2021
+# IP Build 3246043 on Fri Jun 11 00:30:35 MDT 2021
+# Start of session at: Tue Nov 19 10:48:35 2024
+# Process ID: 36425
+# Current directory: /vortex/hw/syn/xilinx/xrt
+# Command line: vivado -source /vortex/hw/syn/xilinx/xrt/build_1iw_2c_64w_32t_xilinx_u50_gen3x16_xdma_201920_3_hw/_x/link/vivado/vpl/prj/prj.xpr
+# Log file: /vortex/hw/syn/xilinx/xrt/vivado.log
+# Journal file: /vortex/hw/syn/xilinx/xrt/vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project /vortex/hw/syn/xilinx/xrt/build_1iw_2c_64w_32t_xilinx_u50_gen3x16_xdma_201920_3_hw/_x/link/vivado/vpl/prj/prj.xpr
+file mkdir /vortex/hw/syn/xilinx/xrt/build_1iw_2c_64w_32t_xilinx_u50_gen3x16_xdma_201920_3_hw/_x/link/vivado/vpl/prj/prj.srcs/constrs_1

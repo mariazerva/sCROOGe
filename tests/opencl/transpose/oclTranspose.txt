@@ -1,0 +1,11 @@
+./transpose Starting...
+
+WARNING: NVIDIA OpenCL platform not found - defaulting to first platform!
+
+Device 0: Vortex OpenGPU
+
+Processing a 128 by 128 matrix of floats...
+
+
+Comparing results with CPU computation... 
+

@@ -1,0 +1,26 @@
+HEADER
+VTF File Version,1.1
+VTF File Type,1
+PID,15893
+Generated on,2024-10-24 18:05:27
+Resolution,ms
+Min Resolution,ns
+Trace Version,1.1
+TraceID,15894
+XRT  Version,2.13.0
+Tool Version,2022.1
+Platform,
+Target,System Run
+
+STRUCTURE
+Group_Start,
+Group_End,
+
+MAPPING
+1,vortex_afu
+2,vortex_afu_1
+
+EVENTS
+
+DEPENDENCIES
+

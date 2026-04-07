@@ -1,0 +1,24 @@
+main.o: /vortex/tests/opencl/spmv/main.cc /opt/pocl/include/CL/cl.h \
+ /opt/pocl/include/CL/cl_version.h /opt/pocl/include/CL/cl_platform.h \
+ /opt/pocl/include/CL/cl_ext.h /vortex/tests/opencl/spmv/parboil.h \
+ /vortex/tests/opencl/spmv/convert_dataset.h \
+ /vortex/tests/opencl/spmv/file.h /vortex/tests/opencl/spmv/gpu_info.h \
+ /vortex/tests/opencl/spmv/ocl.h
+parboil_opencl.o: /vortex/tests/opencl/spmv/parboil_opencl.c \
+ /vortex/tests/opencl/spmv/parboil.h /opt/pocl/include/CL/cl.h \
+ /opt/pocl/include/CL/cl_version.h /opt/pocl/include/CL/cl_platform.h \
+ /vortex/tests/opencl/spmv/perfmon.h \
+ /vortex/tests/opencl/spmv/perf_util.h
+args.o: /vortex/tests/opencl/spmv/args.c \
+ /vortex/tests/opencl/spmv/parboil.h /opt/pocl/include/CL/cl.h \
+ /opt/pocl/include/CL/cl_version.h /opt/pocl/include/CL/cl_platform.h
+gpu_info.o: /vortex/tests/opencl/spmv/gpu_info.c \
+ /vortex/tests/opencl/spmv/gpu_info.h
+file.o: /vortex/tests/opencl/spmv/file.c
+convert_dataset.o: /vortex/tests/opencl/spmv/convert_dataset.c \
+ /vortex/tests/opencl/spmv/convert_dataset.h \
+ /vortex/tests/opencl/spmv/mmio.h
+mmio.o: /vortex/tests/opencl/spmv/mmio.c /vortex/tests/opencl/spmv/mmio.h
+ocl.o: /vortex/tests/opencl/spmv/ocl.c /opt/pocl/include/CL/cl.h \
+ /opt/pocl/include/CL/cl_version.h /opt/pocl/include/CL/cl_platform.h \
+ /vortex/tests/opencl/spmv/ocl.h

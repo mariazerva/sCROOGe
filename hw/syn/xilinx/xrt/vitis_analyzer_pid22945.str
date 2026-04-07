@@ -1,0 +1,124 @@
+/*
+
+Xilinx Vitis Analyzer v2021.1 (64-bit) [Major: 2021, Minor: 1]
+SW Build: 3247384 on Thu Jun 10 19:36:07 MDT 2021
+
+Process ID (PID): 22945
+License: Customer
+Mode: GUI Mode
+
+Current time: 	Thu Oct 31 19:58:45 UTC 2024
+Time zone: 	Coordinated Universal Time (Etc/UTC)
+
+OS: Ubuntu
+OS Version: 4.15.0-197-generic
+OS Architecture: amd64
+Available processors (cores): 40
+
+Display: localhost:10.0
+Screen size: 3840x1080
+Screen resolution (DPI): 100
+Available screens: 1
+Default font: family=Dialog,name=Dialog,style=plain,size=12
+Scale size: 12
+
+Java version: 	11.0.2 64-bit
+Java home: 	/opt/Xilinx/Vitis/2021.1/tps/lnx64/jre11.0.2
+Java executable: 	/opt/Xilinx/Vitis/2021.1/tps/lnx64/jre11.0.2/bin/java
+Java initial memory (-Xms): 	256 MB
+Java maximum memory (-Xmx):	 3 GB
+
+
+User name: 	root
+User home directory: /root
+User working directory: /vortex/hw/syn/xilinx/xrt
+User country: 	US
+User language: 	en
+User locale: 	en_US
+
+RDI_BASEROOT: /opt/Xilinx/Vitis
+HDI_APPROOT: /opt/Xilinx/Vitis/2021.1
+RDI_DATADIR: /opt/Xilinx/Vitis/2021.1/data
+RDI_BINDIR: /opt/Xilinx/Vitis/2021.1/bin
+
+Vitis Analyzer preferences file: /root/.Xilinx/vitis_analyzer/2021.1/vitis_analyzer.xml
+Vitis Analyzer preferences directory: /root/.Xilinx/vitis_analyzer/2021.1/
+Vitis Analyzer layouts directory: /root/.Xilinx/vitis_analyzer/2021.1/data/layouts
+PlanAhead jar file: 	/opt/Xilinx/Vitis/2021.1/lib/classes/frank.jar
+Vitis Analyzer log file: 	/vortex/hw/syn/xilinx/xrt/vitis_analyzer.log
+Vitis Analyzer journal file: 	/vortex/hw/syn/xilinx/xrt/vitis_analyzer.jou
+Engine tmp dir: 	./.Xil/vitis_analyzer-22945-coroni
+
+Xilinx Environment Variables
+----------------------------
+XILINX_DSP: 
+XILINX_HLS: /opt/Xilinx/Vitis_HLS/2021.1
+XILINX_PLANAHEAD: /opt/Xilinx/Vitis/2021.1
+XILINX_SDK: /opt/Xilinx/Vitis/2021.1
+XILINX_VITIS: /opt/Xilinx/Vitis/2021.1
+XILINX_VIVADO: /opt/Xilinx/Vivado/2021.1
+XILINX_VIVADO_HLS: /opt/Xilinx/Vivado/2021.1
+XILINX_XRT: /opt/xilinx/xrt
+
+
+GUI allocated memory:	256 MB
+GUI max memory:		3,072 MB
+Engine allocated memory: 1,734 MB
+
+Copyright 1986-2021 Xilinx, Inc. All Rights Reserved.
+
+*/
+
+// TclEventType: START_GUI
+// Tcl Message: start_gui 
+// Vitis Analyzer Command Line Arguments: /vortex/hw/syn/xilinx/xrt/build_1c_16w_32t_xilinx_u50_gen3x16_xdma_201920_3_hw/bin/vortex_afu.xclbin.link_summary
+// bz (ct):  Open Files : addNotify
+// WARNING: HEventQueue.dispatchEvent() is taking  1078 ms.
+dismissDialog("Open Files"); // bz
+// Tcl Command: 'create_project dummy'
+// TclEventType: PROJECT_NEW
+// Opening Summary: Resource{value=FrankResource.FrankReportHolderType_LINK_SUMMARY}Type{value=LINK_SUMMARY},SummaryFile{file=/vortex/hw/syn/xilinx/xrt/build_1c_16w_32t_xilinx_u50_gen3x16_xdma_201920_3_hw/bin/vortex_afu.xclbin.link_summary}
+// bz (ct):  Open Summary : addNotify
+// WARNING: HEventQueue.dispatchEvent() is taking  1356 ms.
+// Tcl Message: create_project dummy 
+// HMemoryUtils.trashcanNow. Engine heap size: 1,740 MB. GUI used memory: 57 MB. Current time: 10/31/24, 7:58:46 PM UTC
+dismissDialog("Open Summary"); // bz
+// [GUI Memory]: 79 MB (+80478kb) [00:00:20]
+// [Engine Memory]: 1,744 MB (+1677306kb) [00:00:20]
+// JavaFX intialization before: 1730404728850
+// HOptionPane Error: 'This feature is currently unsupported on 'Ubuntu' (Unsupported Feature)'
+// Elapsed time: 36 seconds
+selectButton("OptionPane.button", "OK"); // JButton
+selectTree(FrankResource.ReportNavigatorTreePanel_REPORT_NAVIGATOR_TREE, "[root, Resource{value=FrankResource.FrankViewType_UTILIZATION}Type{value=UTILIZATION_REPORT},SummaryFile{file=vortex_afu.xclbin.link_summary isArchive=false},ReportFile{file=imp/impl_1_slr_util_routed.pb}]", 8, false); // b
+// Opening Report: Resource{value=FrankResource.FrankViewType_UTILIZATION}Type{value=UTILIZATION_REPORT},SummaryFile{file=vortex_afu.xclbin.link_summary isArchive=false},ReportFile{file=imp/impl_1_slr_util_routed.pb}
+// HMemoryUtils.trashcanNow. Engine heap size: 1,963 MB. GUI used memory: 136 MB. Current time: 10/31/24, 7:59:35 PM UTC
+// Elapsed time: 234 seconds
+selectTree(FrankResource.ReportNavigatorTreePanel_REPORT_NAVIGATOR_TREE, "[root, Resource{value=FrankResource.FrankViewType_PLATFORM_DIAGRAM}Type{value=PLATFORM_DIAGRAM_REPORT},SummaryFile{file=vortex_afu.xclbin.link_summary isArchive=false},ReportFile{file=int/systemDiagramModelSlrBaseAddress.json}]", 3, false); // b
+// Opening Report: Resource{value=FrankResource.FrankViewType_PLATFORM_DIAGRAM}Type{value=PLATFORM_DIAGRAM_REPORT},SummaryFile{file=vortex_afu.xclbin.link_summary isArchive=false},ReportFile{file=int/systemDiagramModelSlrBaseAddress.json}
+selectTree(FrankResource.ReportNavigatorTreePanel_REPORT_NAVIGATOR_TREE, "[root, Resource{value=FrankResource.FrankViewType_DEVICE_MAP}Type{value=DEVICE_MAP_REPORT},SummaryFile{file=vortex_afu.xclbin.link_summary isArchive=false},ReportFile{file=int/kernel_service.pb}]", 4, false); // b
+// Opening Report: Resource{value=FrankResource.FrankViewType_DEVICE_MAP}Type{value=DEVICE_MAP_REPORT},SummaryFile{file=vortex_afu.xclbin.link_summary isArchive=false},ReportFile{file=int/kernel_service.pb}
+// Elapsed time: 48 seconds
+selectTree(FrankResource.ReportNavigatorTreePanel_REPORT_NAVIGATOR_TREE, "[root, Resource{value=FrankResource.FrankViewType_SYSTEM_ESTIMATE}Type{value=SYSTEM_ESTIMATE_REPORT},SummaryFile{file=vortex_afu.xclbin.link_summary isArchive=false},ReportFile{file=link/system_estimate_vortex_afu.xtxt}]", 5, false); // b
+// Opening Report: Resource{value=FrankResource.FrankViewType_SYSTEM_ESTIMATE}Type{value=SYSTEM_ESTIMATE_REPORT},SummaryFile{file=vortex_afu.xclbin.link_summary isArchive=false},ReportFile{file=link/system_estimate_vortex_afu.xtxt}
+// HMemoryUtils.trashcanNow. Engine heap size: 1,982 MB. GUI used memory: 146 MB. Current time: 10/31/24, 8:04:20 PM UTC
+selectTree(FrankResource.ReportNavigatorTreePanel_REPORT_NAVIGATOR_TREE, "[root, Resource{value=FrankResource.FrankViewType_SYSTEM_GUIDANCE}Type{value=SYSTEM_GUIDANCE_REPORT},SummaryFile{file=vortex_afu.xclbin.link_summary isArchive=false},ReportFile{file=_x/v++_link_vortex_afu_guidance.pb}]", 6, false); // b
+// Opening Report: Resource{value=FrankResource.FrankViewType_SYSTEM_GUIDANCE}Type{value=SYSTEM_GUIDANCE_REPORT},SummaryFile{file=vortex_afu.xclbin.link_summary isArchive=false},ReportFile{file=_x/v++_link_vortex_afu_guidance.pb}
+// bz (ct):  Open System Guidance Report [vortex_afu (Hardware)] : addNotify
+// [GUI Memory]: 186 MB (+108025kb) [00:05:54]
+// [Engine Memory]: 1,983 MB (+158914kb) [00:05:54]
+dismissDialog("Open System Guidance Report [vortex_afu (Hardware)]"); // bz
+selectTree(FrankResource.ReportNavigatorTreePanel_REPORT_NAVIGATOR_TREE, "[root, Resource{value=FrankResource.FrankViewType_TIMING_SUMMARY}Type{value=TIMING_SUMMARY_REPORT},SummaryFile{file=vortex_afu.xclbin.link_summary isArchive=false},ReportFile{file=imp/impl_1_hw_bb_locked_timing_summary_init.rpt}]", 7, false); // b
+// Opening Report: Resource{value=FrankResource.FrankViewType_TIMING_SUMMARY}Type{value=TIMING_SUMMARY_REPORT},SummaryFile{file=vortex_afu.xclbin.link_summary isArchive=false},ReportFile{file=imp/impl_1_hw_bb_locked_timing_summary_init.rpt}
+// WARNING: HEventQueue.dispatchEvent() is taking  1011 ms.
+// Elapsed time: 15 seconds
+selectTree(FrankResource.ReportNavigatorTreePanel_REPORT_NAVIGATOR_TREE, "[root, Resource{value=FrankResource.FrankViewType_SYSTEM_DIAGRAM}Type{value=SYSTEM_DIAGRAM_REPORT},SummaryFile{file=vortex_afu.xclbin.link_summary isArchive=false},ReportFile{file=int/systemDiagramModelSlrBaseAddress.json}]", 2, false); // b
+// Opening Report: Resource{value=FrankResource.FrankViewType_SYSTEM_DIAGRAM}Type{value=SYSTEM_DIAGRAM_REPORT},SummaryFile{file=vortex_afu.xclbin.link_summary isArchive=false},ReportFile{file=int/systemDiagramModelSlrBaseAddress.json}
+// WARNING: HEventQueue.dispatchEvent() is taking  1045 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  1065 ms.
+// Elapsed time: 142 seconds
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "System Diagram", 1); // m
+selectTree(RDIResource.NavigableReportTab_REPORT_NAVIGATION_TREE, "[null, Device Utilization, Post Route SLR]", 4, false); // r
+// WARNING: HEventQueue.dispatchEvent() is taking  1682 ms.
+// Elapsed time: 22 seconds
+selectTree(RDIResource.NavigableReportTab_REPORT_NAVIGATION_TREE, "[null, Device Utilization]", 1, true); // r - Node
+selectTree(RDIResource.NavigableReportTab_REPORT_NAVIGATION_TREE, "[null, Device Utilization]", 1, true); // r - Node

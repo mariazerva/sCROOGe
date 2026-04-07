@@ -1,0 +1,27 @@
+#
+# An unexpected error has occurred (11)
+#
+Stack:
+/opt/Xilinx/Vitis/2021.1/tps/lnx64/jre11.0.2/lib//server/libjvm.so(+0xc04c3b) [0x7f0b56c7cc3b]
+/opt/Xilinx/Vitis/2021.1/tps/lnx64/jre11.0.2/lib//server/libjvm.so(JVM_handle_linux_signal+0x14e) [0x7f0b56c818de]
+/opt/Xilinx/Vitis/2021.1/tps/lnx64/jre11.0.2/lib//server/libjvm.so(+0xbfd538) [0x7f0b56c75538]
+/lib/x86_64-linux-gnu/libc.so.6(+0x43090) [0x7f0b6414f090]
+/opt/Xilinx/Vitis/2021.1/lib/lnx64.o/librdi_common.so(+0xb2b8ff) [0x7f0b655de8ff]
+/opt/Xilinx/Vitis/2021.1/lib/lnx64.o/librdi_common.so(HUTGuiEventBroker::addListener_(int, void*, boost::signals2::slot<void (HUTGuiEvent::GuiEventBase const*), boost::function<void (HUTGuiEvent::GuiEventBase const*)> > const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)+0xf2) [0x7f0b655df6d2]
+/opt/Xilinx/Vitis/2021.1/lib/lnx64.o/librdi_constraints.so(HLFMgr::HLFMgr()+0x271) [0x7f0b2dbd4281]
+/opt/Xilinx/Vitis/2021.1/lib/lnx64.o/librdi_constraints.so(+0x89c09b) [0x7f0b2cd4409b]
+/lib64/ld-linux-x86-64.so.2(+0x11b9a) [0x7f0b6614cb9a]
+/lib64/ld-linux-x86-64.so.2(+0x11ca1) [0x7f0b6614cca1]
+/lib/x86_64-linux-gnu/libc.so.6(_dl_catch_exception+0xe5) [0x7f0b6426cba5]
+/lib64/ld-linux-x86-64.so.2(+0x160cf) [0x7f0b661510cf]
+/lib/x86_64-linux-gnu/libc.so.6(_dl_catch_exception+0x88) [0x7f0b6426cb48]
+/lib64/ld-linux-x86-64.so.2(+0x1560a) [0x7f0b6615060a]
+/lib/x86_64-linux-gnu/libdl.so.2(+0x134c) [0x7f0b5f18e34c]
+/lib/x86_64-linux-gnu/libc.so.6(_dl_catch_exception+0x88) [0x7f0b6426cb48]
+/lib/x86_64-linux-gnu/libc.so.6(_dl_catch_error+0x33) [0x7f0b6426cc13]
+/lib/x86_64-linux-gnu/libdl.so.2(+0x1b59) [0x7f0b5f18eb59]
+/lib/x86_64-linux-gnu/libdl.so.2(dlopen+0x4a) [0x7f0b5f18e3da]
+/opt/Xilinx/Vitis/2021.1/tps/lnx64/jre11.0.2/lib//server/libjvm.so(+0xbfee31) [0x7f0b56c76e31]
+/opt/Xilinx/Vitis/2021.1/tps/lnx64/jre11.0.2/lib//server/libjvm.so(JVM_LoadLibrary+0x121) [0x7f0b569a85c1]
+/opt/Xilinx/Vitis/2021.1/tps/lnx64/jre11.0.2/lib/libjava.so(Java_java_lang_ClassLoader_00024NativeLibrary_load0+0x198) [0x7f0b55c4ceb8]
+[0x7f0b3e45d950]

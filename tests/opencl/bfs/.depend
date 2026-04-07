@@ -1,0 +1,4 @@
+main.o: /vortex/tests/opencl/bfs/main.cc \
+ /vortex/tests/opencl/bfs/CLHelper.h /opt/pocl/include/CL/cl.h \
+ /opt/pocl/include/CL/cl_version.h /opt/pocl/include/CL/cl_platform.h \
+ /vortex/tests/opencl/bfs/util.h

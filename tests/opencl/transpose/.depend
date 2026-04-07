@@ -1,0 +1,21 @@
+main.o: /vortex/tests/opencl/transpose/main.cc \
+ /vortex/tests/opencl/transpose/oclUtils.h \
+ /vortex/tests/opencl/transpose/shrUtils.h /opt/pocl/include/CL/opencl.h \
+ /opt/pocl/include/CL/cl.h /opt/pocl/include/CL/cl_version.h \
+ /opt/pocl/include/CL/cl_platform.h /opt/pocl/include/CL/cl_gl.h \
+ /opt/pocl/include/CL/cl_ext.h /opt/pocl/include/CL/cl_ext_pocl.h \
+ /vortex/tests/opencl/transpose/shrQATest.h
+oclUtils.o: /vortex/tests/opencl/transpose/oclUtils.cpp \
+ /vortex/tests/opencl/transpose/oclUtils.h \
+ /vortex/tests/opencl/transpose/shrUtils.h /opt/pocl/include/CL/opencl.h \
+ /opt/pocl/include/CL/cl.h /opt/pocl/include/CL/cl_version.h \
+ /opt/pocl/include/CL/cl_platform.h /opt/pocl/include/CL/cl_gl.h \
+ /opt/pocl/include/CL/cl_ext.h /opt/pocl/include/CL/cl_ext_pocl.h
+shrUtils.o: /vortex/tests/opencl/transpose/shrUtils.cpp \
+ /vortex/tests/opencl/transpose/shrUtils.h \
+ /vortex/tests/opencl/transpose/cmd_arg_reader.h \
+ /vortex/tests/opencl/transpose/exception.h
+cmd_arg_reader.o: /vortex/tests/opencl/transpose/cmd_arg_reader.cpp \
+ /vortex/tests/opencl/transpose/cmd_arg_reader.h \
+ /vortex/tests/opencl/transpose/exception.h
+transpose_gold.o: /vortex/tests/opencl/transpose/transpose_gold.cpp

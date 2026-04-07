@@ -1,0 +1,97 @@
+/*
+
+Xilinx Vitis Analyzer v2021.1 (64-bit) [Major: 2021, Minor: 1]
+SW Build: 3247384 on Thu Jun 10 19:36:07 MDT 2021
+
+Process ID (PID): 1297
+License: Customer
+Mode: GUI Mode
+
+Current time: 	Sat Nov 02 21:08:22 UTC 2024
+Time zone: 	Coordinated Universal Time (Etc/UTC)
+
+OS: Ubuntu
+OS Version: 4.15.0-197-generic
+OS Architecture: amd64
+Available processors (cores): 40
+
+Display: localhost:10.0
+Screen size: 3840x1080
+Screen resolution (DPI): 100
+Available screens: 1
+Default font: family=Dialog,name=Dialog,style=plain,size=12
+Scale size: 12
+
+Java version: 	11.0.2 64-bit
+Java home: 	/opt/Xilinx/Vitis/2021.1/tps/lnx64/jre11.0.2
+Java executable: 	/opt/Xilinx/Vitis/2021.1/tps/lnx64/jre11.0.2/bin/java
+Java initial memory (-Xms): 	256 MB
+Java maximum memory (-Xmx):	 3 GB
+
+
+User name: 	root
+User home directory: /root
+User working directory: /vortex/hw/syn/xilinx/xrt
+User country: 	US
+User language: 	en
+User locale: 	en_US
+
+RDI_BASEROOT: /opt/Xilinx/Vitis
+HDI_APPROOT: /opt/Xilinx/Vitis/2021.1
+RDI_DATADIR: /opt/Xilinx/Vitis/2021.1/data
+RDI_BINDIR: /opt/Xilinx/Vitis/2021.1/bin
+
+Vitis Analyzer preferences file: /root/.Xilinx/vitis_analyzer/2021.1/vitis_analyzer.xml
+Vitis Analyzer preferences directory: /root/.Xilinx/vitis_analyzer/2021.1/
+Vitis Analyzer layouts directory: /root/.Xilinx/vitis_analyzer/2021.1/data/layouts
+PlanAhead jar file: 	/opt/Xilinx/Vitis/2021.1/lib/classes/frank.jar
+Vitis Analyzer log file: 	/vortex/hw/syn/xilinx/xrt/vitis_analyzer.log
+Vitis Analyzer journal file: 	/vortex/hw/syn/xilinx/xrt/vitis_analyzer.jou
+Engine tmp dir: 	./.Xil/vitis_analyzer-1297-coroni
+
+Xilinx Environment Variables
+----------------------------
+XILINX_DSP: 
+XILINX_HLS: /opt/Xilinx/Vitis_HLS/2021.1
+XILINX_PLANAHEAD: /opt/Xilinx/Vitis/2021.1
+XILINX_SDK: /opt/Xilinx/Vitis/2021.1
+XILINX_VITIS: /opt/Xilinx/Vitis/2021.1
+XILINX_VIVADO: /opt/Xilinx/Vivado/2021.1
+XILINX_VIVADO_HLS: /opt/Xilinx/Vivado/2021.1
+XILINX_XRT: /opt/xilinx/xrt
+
+
+GUI allocated memory:	256 MB
+GUI max memory:		3,072 MB
+Engine allocated memory: 1,763 MB
+
+Copyright 1986-2021 Xilinx, Inc. All Rights Reserved.
+
+*/
+
+// TclEventType: START_GUI
+// Tcl Message: start_gui 
+// Vitis Analyzer Command Line Arguments: /vortex/hw/syn/xilinx/xrt/build_1iw_1c_16w_32t_xilinx_u50_gen3x16_xdma_201920_3_hw/bin/vortex_afu.xclbin.link_summary
+// bz (ct):  Open Files : addNotify
+dismissDialog("Open Files"); // bz
+// Tcl Command: 'create_project dummy'
+// TclEventType: PROJECT_NEW
+// Opening Summary: Resource{value=FrankResource.FrankReportHolderType_LINK_SUMMARY}Type{value=LINK_SUMMARY},SummaryFile{file=/vortex/hw/syn/xilinx/xrt/build_1iw_1c_16w_32t_xilinx_u50_gen3x16_xdma_201920_3_hw/bin/vortex_afu.xclbin.link_summary}
+// bz (ct):  Open Summary : addNotify
+// Tcl Message: create_project dummy 
+dismissDialog("Open Summary"); // bz
+// [GUI Memory]: 90 MB (+92075kb) [00:00:15]
+// [Engine Memory]: 1,768 MB (+1702820kb) [00:00:15]
+// HMemoryUtils.trashcanNow. Engine heap size: 1,775 MB. GUI used memory: 58 MB. Current time: 11/2/24, 9:08:23 PM UTC
+// JavaFX intialization before: 1730581704430
+// HOptionPane Error: 'This feature is currently unsupported on 'Ubuntu' (Unsupported Feature)'
+selectButton("OptionPane.button", "OK"); // JButton
+selectTree(FrankResource.ReportNavigatorTreePanel_REPORT_NAVIGATOR_TREE, "[root, Resource{value=FrankResource.FrankViewType_TIMING_SUMMARY}Type{value=TIMING_SUMMARY_REPORT},SummaryFile{file=vortex_afu.xclbin.link_summary isArchive=false},ReportFile{file=imp/impl_1_hw_bb_locked_timing_summary_init.rpt}]", 7, false); // b
+// Opening Report: Resource{value=FrankResource.FrankViewType_TIMING_SUMMARY}Type{value=TIMING_SUMMARY_REPORT},SummaryFile{file=vortex_afu.xclbin.link_summary isArchive=false},ReportFile{file=imp/impl_1_hw_bb_locked_timing_summary_init.rpt}
+selectTree(FrankResource.ReportNavigatorTreePanel_REPORT_NAVIGATOR_TREE, "[root, Resource{value=FrankResource.FrankViewType_UTILIZATION}Type{value=UTILIZATION_REPORT},SummaryFile{file=vortex_afu.xclbin.link_summary isArchive=false},ReportFile{file=imp/impl_1_slr_util_routed.pb}]", 8, false); // b
+// Opening Report: Resource{value=FrankResource.FrankViewType_UTILIZATION}Type{value=UTILIZATION_REPORT},SummaryFile{file=vortex_afu.xclbin.link_summary isArchive=false},ReportFile{file=imp/impl_1_slr_util_routed.pb}
+selectTree(FrankResource.ReportNavigatorTreePanel_REPORT_NAVIGATOR_TREE, "[root, Resource{value=FrankResource.FrankViewType_LOG}Type{value=LOG_REPORT},SummaryFile{file=vortex_afu.xclbin.link_summary isArchive=false},ReportFile{file=bin/vortex_afu.xclbin.log}]", 9, false); // b
+// bz (ct):  Open Log Report : addNotify
+// HMemoryUtils.trashcanNow. Engine heap size: 2,199 MB. GUI used memory: 194 MB. Current time: 11/2/24, 9:08:43 PM UTC
+// HMemoryUtils.trashcanNow. Engine heap size: 2,200 MB. GUI used memory: 195 MB. Current time: 11/2/24, 9:09:11 PM UTC
+// HMemoryUtils.trashcanNow. Engine heap size: 2,200 MB. GUI used memory: 194 MB. Current time: 11/2/24, 9:09:41 PM UTC

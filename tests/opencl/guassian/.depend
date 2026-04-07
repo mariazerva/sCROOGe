@@ -1,0 +1,13 @@
+main.o: /vortex/tests/opencl/guassian/main.cc \
+ /vortex/tests/opencl/guassian/gaussianElim.h \
+ /vortex/tests/opencl/guassian/clutils.h /opt/pocl/include/CL/cl.h \
+ /opt/pocl/include/CL/cl_version.h /opt/pocl/include/CL/cl_platform.h \
+ /opt/pocl/include/CL/opencl.h /opt/pocl/include/CL/cl_gl.h \
+ /opt/pocl/include/CL/cl_ext.h /opt/pocl/include/CL/cl_ext_pocl.h
+clutils.o: /vortex/tests/opencl/guassian/clutils.cpp \
+ /opt/pocl/include/CL/cl.h /opt/pocl/include/CL/cl_version.h \
+ /opt/pocl/include/CL/cl_platform.h \
+ /vortex/tests/opencl/guassian/clutils.h \
+ /vortex/tests/opencl/guassian/utils.h
+utils.o: /vortex/tests/opencl/guassian/utils.cpp \
+ /vortex/tests/opencl/guassian/utils.h

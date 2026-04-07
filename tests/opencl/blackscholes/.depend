@@ -1,0 +1,41 @@
+main.o: /vortex/tests/opencl/blackscholes/main.cc \
+ /vortex/tests/opencl/blackscholes/oclUtils.h \
+ /vortex/tests/opencl/blackscholes/shrUtils.h \
+ /opt/pocl/include/CL/opencl.h /opt/pocl/include/CL/cl.h \
+ /opt/pocl/include/CL/cl_version.h /opt/pocl/include/CL/cl_platform.h \
+ /opt/pocl/include/CL/cl_gl.h /opt/pocl/include/CL/cl_ext.h \
+ /opt/pocl/include/CL/cl_ext_pocl.h \
+ /vortex/tests/opencl/blackscholes/shrQATest.h \
+ /vortex/tests/opencl/blackscholes/oclBlackScholes_common.h
+oclUtils.o: /vortex/tests/opencl/blackscholes/oclUtils.cpp \
+ /vortex/tests/opencl/blackscholes/oclUtils.h \
+ /vortex/tests/opencl/blackscholes/shrUtils.h \
+ /opt/pocl/include/CL/opencl.h /opt/pocl/include/CL/cl.h \
+ /opt/pocl/include/CL/cl_version.h /opt/pocl/include/CL/cl_platform.h \
+ /opt/pocl/include/CL/cl_gl.h /opt/pocl/include/CL/cl_ext.h \
+ /opt/pocl/include/CL/cl_ext_pocl.h
+shrUtils.o: /vortex/tests/opencl/blackscholes/shrUtils.cpp \
+ /vortex/tests/opencl/blackscholes/shrUtils.h \
+ /vortex/tests/opencl/blackscholes/cmd_arg_reader.h \
+ /vortex/tests/opencl/blackscholes/exception.h
+cmd_arg_reader.o: /vortex/tests/opencl/blackscholes/cmd_arg_reader.cpp \
+ /vortex/tests/opencl/blackscholes/cmd_arg_reader.h \
+ /vortex/tests/opencl/blackscholes/exception.h
+oclBlackScholes_launcher.o: \
+ /vortex/tests/opencl/blackscholes/oclBlackScholes_launcher.cpp \
+ /vortex/tests/opencl/blackscholes/oclUtils.h \
+ /vortex/tests/opencl/blackscholes/shrUtils.h \
+ /opt/pocl/include/CL/opencl.h /opt/pocl/include/CL/cl.h \
+ /opt/pocl/include/CL/cl_version.h /opt/pocl/include/CL/cl_platform.h \
+ /opt/pocl/include/CL/cl_gl.h /opt/pocl/include/CL/cl_ext.h \
+ /opt/pocl/include/CL/cl_ext_pocl.h \
+ /vortex/tests/opencl/blackscholes/oclBlackScholes_common.h
+oclBlackScholes_gold.o: \
+ /vortex/tests/opencl/blackscholes/oclBlackScholes_gold.cpp \
+ /vortex/tests/opencl/blackscholes/oclBlackScholes_common.h \
+ /vortex/tests/opencl/blackscholes/oclUtils.h \
+ /vortex/tests/opencl/blackscholes/shrUtils.h \
+ /opt/pocl/include/CL/opencl.h /opt/pocl/include/CL/cl.h \
+ /opt/pocl/include/CL/cl_version.h /opt/pocl/include/CL/cl_platform.h \
+ /opt/pocl/include/CL/cl_gl.h /opt/pocl/include/CL/cl_ext.h \
+ /opt/pocl/include/CL/cl_ext_pocl.h

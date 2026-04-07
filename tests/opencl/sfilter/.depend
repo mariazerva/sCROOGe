@@ -1,0 +1,2 @@
+main.o: /vortex/tests/opencl/sfilter/main.cc /opt/pocl/include/CL/cl.h \
+ /opt/pocl/include/CL/cl_version.h /opt/pocl/include/CL/cl_platform.h

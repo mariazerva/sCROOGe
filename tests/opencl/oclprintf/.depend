@@ -1,0 +1,5 @@
+main.o: /vortex/tests/opencl/oclprintf/main.cc \
+ /opt/pocl/include/CL/opencl.h /opt/pocl/include/CL/cl.h \
+ /opt/pocl/include/CL/cl_version.h /opt/pocl/include/CL/cl_platform.h \
+ /opt/pocl/include/CL/cl_gl.h /opt/pocl/include/CL/cl_ext.h \
+ /opt/pocl/include/CL/cl_ext_pocl.h

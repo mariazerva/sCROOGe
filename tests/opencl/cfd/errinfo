@@ -1,0 +1,8 @@
+error: /root/.cache/pocl/uncached/tempfile_3JzZk6.cl:60:15: expected expression
+error: /root/.cache/pocl/uncached/tempfile_3JzZk6.cl:60:9: use of undeclared identifier 'sqrtf'
+error: /root/.cache/pocl/uncached/tempfile_3JzZk6.cl:116:56: use of undeclared identifier 'sqrtf'
+error: /root/.cache/pocl/uncached/tempfile_3JzZk6.cl:116:37: use of undeclared identifier 'sqrtf'
+error: /root/.cache/pocl/uncached/tempfile_3JzZk6.cl:180:16: use of undeclared identifier 'sqrtf'
+error: /root/.cache/pocl/uncached/tempfile_3JzZk6.cl:198:72: use of undeclared identifier 'sqrtf'
+Device Vortex OpenGPU failed to build the program
+

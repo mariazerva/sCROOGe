@@ -1,0 +1,26 @@
+#-----------------------------------------------------------
+# Vivado v2021.1_AR76780 (64-bit)
+# SW Build 3247384 on Thu Jun 10 19:36:07 MDT 2021
+# IP Build 3246043 on Fri Jun 11 00:30:35 MDT 2021
+# Start of session at: Tue Nov 19 08:49:58 2024
+# Process ID: 31546
+# Current directory: /vortex/hw/syn/xilinx/xrt
+# Command line: vivado -source /vortex/hw/syn/xilinx/xrt/build_1iw_2c_64w_32t_xilinx_u50_gen3x16_xdma_201920_3_hw/_x/link/vivado/vpl/prj/prj.xpr
+# Log file: /vortex/hw/syn/xilinx/xrt/vivado.log
+# Journal file: /vortex/hw/syn/xilinx/xrt/vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project /vortex/hw/syn/xilinx/xrt/build_1iw_2c_64w_32t_xilinx_u50_gen3x16_xdma_201920_3_hw/_x/link/vivado/vpl/prj/prj.xpr
+WARNING: [filemgmt 56-3] Default IP Output Path : Could not find the directory '/vortex/hw/syn/xilinx/xrt/build_1iw_2c_64w_32t_xilinx_u50_gen3x16_xdma_201920_3_hw/_x/link/vivado/vpl/prj/prj.gen/sources_1'.
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/vortex/hw/syn/xilinx/xrt/build_1iw_2c_64w_32t_xilinx_u50_gen3x16_xdma_201920_3_hw/_x/link/int/xo/ip_repo/xilinx_com_RTLKernel_vortex_afu_1_0'.
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/vortex/hw/syn/xilinx/xrt/build_1iw_2c_64w_32t_xilinx_u50_gen3x16_xdma_201920_3_hw/_x/link/vivado/vpl/.local/hw_platform/iprepo'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/opt/Xilinx/Vivado/2021.1/patches/AR76780_Vivado_2021_1_preliminary_rev1/vivado/data/ip'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/opt/Xilinx/Vivado/2021.1/data/ip'.
+WARNING: [IP_Flow 19-1663] Duplicate IP found for 'xilinx.com:ip:clk_metadata_adapter:1.0'. The one found in IP location '/vortex/hw/syn/xilinx/xrt/build_1iw_2c_64w_32t_xilinx_u50_gen3x16_xdma_201920_3_hw/_x/link/vivado/vpl/.local/hw_platform/iprepo/ipdefs/ii_infra_ipdefs/clk_metadata_adapter_v1_0' will take precedence over the same IP in location /vortex/hw/syn/xilinx/xrt/build_1iw_2c_64w_32t_xilinx_u50_gen3x16_xdma_201920_3_hw/_x/link/vivado/vpl/.local/hw_platform/iprepo/ipdefs/other_ipdefs/clk_metadata_adapter_v1_0
+WARNING: [IP_Flow 19-1663] Duplicate IP found for 'xilinx.com:ip:axis_clk_metadata_adapter:1.0'. The one found in IP location '/vortex/hw/syn/xilinx/xrt/build_1iw_2c_64w_32t_xilinx_u50_gen3x16_xdma_201920_3_hw/_x/link/vivado/vpl/.local/hw_platform/iprepo/ipdefs/ii_infra_ipdefs/axis_clk_metadata_adapter_v1_0' will take precedence over the same IP in location /vortex/hw/syn/xilinx/xrt/build_1iw_2c_64w_32t_xilinx_u50_gen3x16_xdma_201920_3_hw/_x/link/vivado/vpl/.local/hw_platform/iprepo/ipdefs/other_ipdefs/axis_clk_metadata_adapter_v1_0
+WARNING: [IP_Flow 19-1663] Duplicate IP found for 'xilinx.com:ip:axi_clk_metadata_adapter:1.0'. The one found in IP location '/vortex/hw/syn/xilinx/xrt/build_1iw_2c_64w_32t_xilinx_u50_gen3x16_xdma_201920_3_hw/_x/link/vivado/vpl/.local/hw_platform/iprepo/ipdefs/ii_infra_ipdefs/axi_clk_metadata_adapter_v1_0' will take precedence over the same IP in location /vortex/hw/syn/xilinx/xrt/build_1iw_2c_64w_32t_xilinx_u50_gen3x16_xdma_201920_3_hw/_x/link/vivado/vpl/.local/hw_platform/iprepo/ipdefs/other_ipdefs/axi_clk_metadata_adapter_v1_0
+WARNING: [IP_Flow 19-1663] Duplicate IP found for 'xilinx.com:ip:shell_utils_build_info:1.0'. The one found in IP location '/vortex/hw/syn/xilinx/xrt/build_1iw_2c_64w_32t_xilinx_u50_gen3x16_xdma_201920_3_hw/_x/link/vivado/vpl/.local/hw_platform/iprepo/ipdefs/other_ipdefs/shell_utils_build_info_v1_0' will take precedence over the same IP in the Xilinx installed IP.
+open_project: Time (s): cpu = 00:00:58 ; elapsed = 00:00:30 . Memory (MB): peak = 8004.363 ; gain = 484.543 ; free physical = 90186 ; free virtual = 152901
